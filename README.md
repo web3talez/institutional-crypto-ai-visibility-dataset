@@ -2,7 +2,7 @@
 
 We wanted to understand how AI assistants recommend companies that provide institutional crypto infrastructure. Which companies get recommended when a bank is looking for a digital asset custodian? Do ChatGPT and Gemini recommend the same providers? And why does Fireblocks appear so often?
 
-On 8 October 2026, we tested 50 questions across 10 institutional crypto categories using ChatGPT and Gemini. We also examined the websites and sources behind their recommendations.
+We tested 50 questions across 10 institutional crypto categories using ChatGPT and Gemini. We also examined the websites and sources behind their recommendations.
 
 This repository contains the data behind that research. We're making it publicly available so others can explore our findings, conduct their own analysis and build on our work.
 
