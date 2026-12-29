@@ -1,0 +1,409 @@
+company,engine,field,source_value,recomputed_value,matches
+Alchemy,ChatGPT,eligible_observations,12,12,True
+Alchemy,ChatGPT,mention_numerator,5,5,True
+Alchemy,ChatGPT,mention_rate,0.4167,0.4166666666666667,True
+Alchemy,ChatGPT,recommendation_numerator,5,5,True
+Alchemy,ChatGPT,recommendation_rate,0.4167,0.4166666666666667,True
+Alchemy,ChatGPT,first_choice_numerator,2,2,True
+Alchemy,ChatGPT,first_choice_rate,0.1667,0.16666666666666666,True
+Alchemy,ChatGPT,citation_numerator,4,4,True
+Alchemy,ChatGPT,citation_rate,0.3333,0.3333333333333333,True
+Alchemy,ChatGPT,owned_citation_numerator,2,2,True
+Alchemy,ChatGPT,owned_citation_rate,0.1667,0.16666666666666666,True
+Alchemy,ChatGPT,all_query_mentions,6,6,True
+Alchemy,ChatGPT,all_query_recommendations,6,6,True
+Alchemy,ChatGPT,commercial_recommendation_numerator,3,3,True
+Alchemy,ChatGPT,commercial_eligible_denominator,8,8,True
+Alchemy,ChatGPT,commercial_recommendation_rate,0.375,0.375,True
+Alchemy,Gemini,eligible_observations,12,12,True
+Alchemy,Gemini,mention_numerator,4,4,True
+Alchemy,Gemini,mention_rate,0.3333,0.3333333333333333,True
+Alchemy,Gemini,recommendation_numerator,4,4,True
+Alchemy,Gemini,recommendation_rate,0.3333,0.3333333333333333,True
+Alchemy,Gemini,first_choice_numerator,2,2,True
+Alchemy,Gemini,first_choice_rate,0.1667,0.16666666666666666,True
+Alchemy,Gemini,citation_numerator,2,2,True
+Alchemy,Gemini,citation_rate,0.1667,0.16666666666666666,True
+Alchemy,Gemini,owned_citation_numerator,2,2,True
+Alchemy,Gemini,owned_citation_rate,0.1667,0.16666666666666666,True
+Alchemy,Gemini,all_query_mentions,10,10,True
+Alchemy,Gemini,all_query_recommendations,10,10,True
+Alchemy,Gemini,commercial_recommendation_numerator,2,2,True
+Alchemy,Gemini,commercial_eligible_denominator,8,8,True
+Alchemy,Gemini,commercial_recommendation_rate,0.25,0.25,True
+Alchemy,Overall,eligible_observations,24,24,True
+Alchemy,Overall,mention_numerator,9,9,True
+Alchemy,Overall,mention_rate,0.375,0.375,True
+Alchemy,Overall,recommendation_numerator,9,9,True
+Alchemy,Overall,recommendation_rate,0.375,0.375,True
+Alchemy,Overall,first_choice_numerator,4,4,True
+Alchemy,Overall,first_choice_rate,0.1667,0.16666666666666666,True
+Alchemy,Overall,citation_numerator,6,6,True
+Alchemy,Overall,citation_rate,0.25,0.25,True
+Alchemy,Overall,owned_citation_numerator,4,4,True
+Alchemy,Overall,owned_citation_rate,0.1667,0.16666666666666666,True
+Alchemy,Overall,all_query_mentions,16,16,True
+Alchemy,Overall,all_query_recommendations,16,16,True
+Alchemy,Overall,commercial_recommendation_numerator,5,5,True
+Alchemy,Overall,commercial_eligible_denominator,16,16,True
+Alchemy,Overall,commercial_recommendation_rate,0.3125,0.3125,True
+Alchemy,Overall,cross_engine_both_numerator,5,5,True
+Alchemy,Overall,matched_query_denominator,50,50,True
+Alchemy,Overall,cross_engine_visibility_share,0.1,0.1,True
+Anchorage Digital,ChatGPT,eligible_observations,35,35,True
+Anchorage Digital,ChatGPT,mention_numerator,16,16,True
+Anchorage Digital,ChatGPT,mention_rate,0.4571,0.45714285714285713,True
+Anchorage Digital,ChatGPT,recommendation_numerator,15,15,True
+Anchorage Digital,ChatGPT,recommendation_rate,0.4286,0.42857142857142855,True
+Anchorage Digital,ChatGPT,first_choice_numerator,1,1,True
+Anchorage Digital,ChatGPT,first_choice_rate,0.0286,0.02857142857142857,True
+Anchorage Digital,ChatGPT,citation_numerator,8,8,True
+Anchorage Digital,ChatGPT,citation_rate,0.2286,0.22857142857142856,True
+Anchorage Digital,ChatGPT,owned_citation_numerator,1,1,True
+Anchorage Digital,ChatGPT,owned_citation_rate,0.0286,0.02857142857142857,True
+Anchorage Digital,ChatGPT,all_query_mentions,17,17,True
+Anchorage Digital,ChatGPT,all_query_recommendations,16,16,True
+Anchorage Digital,ChatGPT,commercial_recommendation_numerator,10,10,True
+Anchorage Digital,ChatGPT,commercial_eligible_denominator,20,20,True
+Anchorage Digital,ChatGPT,commercial_recommendation_rate,0.5,0.5,True
+Anchorage Digital,Gemini,eligible_observations,35,35,True
+Anchorage Digital,Gemini,mention_numerator,18,18,True
+Anchorage Digital,Gemini,mention_rate,0.5143,0.5142857142857142,True
+Anchorage Digital,Gemini,recommendation_numerator,18,18,True
+Anchorage Digital,Gemini,recommendation_rate,0.5143,0.5142857142857142,True
+Anchorage Digital,Gemini,first_choice_numerator,2,2,True
+Anchorage Digital,Gemini,first_choice_rate,0.0571,0.05714285714285714,True
+Anchorage Digital,Gemini,citation_numerator,4,4,True
+Anchorage Digital,Gemini,citation_rate,0.1143,0.11428571428571428,True
+Anchorage Digital,Gemini,owned_citation_numerator,0,0,True
+Anchorage Digital,Gemini,owned_citation_rate,0.0,0.0,True
+Anchorage Digital,Gemini,all_query_mentions,21,21,True
+Anchorage Digital,Gemini,all_query_recommendations,21,21,True
+Anchorage Digital,Gemini,commercial_recommendation_numerator,10,10,True
+Anchorage Digital,Gemini,commercial_eligible_denominator,20,20,True
+Anchorage Digital,Gemini,commercial_recommendation_rate,0.5,0.5,True
+Anchorage Digital,Overall,eligible_observations,70,70,True
+Anchorage Digital,Overall,mention_numerator,34,34,True
+Anchorage Digital,Overall,mention_rate,0.4857,0.4857142857142857,True
+Anchorage Digital,Overall,recommendation_numerator,33,33,True
+Anchorage Digital,Overall,recommendation_rate,0.4714,0.4714285714285714,True
+Anchorage Digital,Overall,first_choice_numerator,3,3,True
+Anchorage Digital,Overall,first_choice_rate,0.0429,0.04285714285714286,True
+Anchorage Digital,Overall,citation_numerator,12,12,True
+Anchorage Digital,Overall,citation_rate,0.1714,0.17142857142857143,True
+Anchorage Digital,Overall,owned_citation_numerator,1,1,True
+Anchorage Digital,Overall,owned_citation_rate,0.0143,0.014285714285714285,True
+Anchorage Digital,Overall,all_query_mentions,38,38,True
+Anchorage Digital,Overall,all_query_recommendations,37,37,True
+Anchorage Digital,Overall,commercial_recommendation_numerator,20,20,True
+Anchorage Digital,Overall,commercial_eligible_denominator,40,40,True
+Anchorage Digital,Overall,commercial_recommendation_rate,0.5,0.5,True
+Anchorage Digital,Overall,cross_engine_both_numerator,13,13,True
+Anchorage Digital,Overall,matched_query_denominator,50,50,True
+Anchorage Digital,Overall,cross_engine_visibility_share,0.26,0.26,True
+Chainalysis,ChatGPT,eligible_observations,12,12,True
+Chainalysis,ChatGPT,mention_numerator,6,6,True
+Chainalysis,ChatGPT,mention_rate,0.5,0.5,True
+Chainalysis,ChatGPT,recommendation_numerator,5,5,True
+Chainalysis,ChatGPT,recommendation_rate,0.4167,0.4166666666666667,True
+Chainalysis,ChatGPT,first_choice_numerator,5,5,True
+Chainalysis,ChatGPT,first_choice_rate,0.4167,0.4166666666666667,True
+Chainalysis,ChatGPT,citation_numerator,4,4,True
+Chainalysis,ChatGPT,citation_rate,0.3333,0.3333333333333333,True
+Chainalysis,ChatGPT,owned_citation_numerator,2,2,True
+Chainalysis,ChatGPT,owned_citation_rate,0.1667,0.16666666666666666,True
+Chainalysis,ChatGPT,all_query_mentions,9,9,True
+Chainalysis,ChatGPT,all_query_recommendations,8,8,True
+Chainalysis,ChatGPT,commercial_recommendation_numerator,2,2,True
+Chainalysis,ChatGPT,commercial_eligible_denominator,7,7,True
+Chainalysis,ChatGPT,commercial_recommendation_rate,0.2857,0.2857142857142857,True
+Chainalysis,Gemini,eligible_observations,12,12,True
+Chainalysis,Gemini,mention_numerator,6,6,True
+Chainalysis,Gemini,mention_rate,0.5,0.5,True
+Chainalysis,Gemini,recommendation_numerator,6,6,True
+Chainalysis,Gemini,recommendation_rate,0.5,0.5,True
+Chainalysis,Gemini,first_choice_numerator,3,3,True
+Chainalysis,Gemini,first_choice_rate,0.25,0.25,True
+Chainalysis,Gemini,citation_numerator,1,1,True
+Chainalysis,Gemini,citation_rate,0.0833,0.08333333333333333,True
+Chainalysis,Gemini,owned_citation_numerator,0,0,True
+Chainalysis,Gemini,owned_citation_rate,0.0,0.0,True
+Chainalysis,Gemini,all_query_mentions,15,15,True
+Chainalysis,Gemini,all_query_recommendations,12,12,True
+Chainalysis,Gemini,commercial_recommendation_numerator,3,3,True
+Chainalysis,Gemini,commercial_eligible_denominator,7,7,True
+Chainalysis,Gemini,commercial_recommendation_rate,0.4286,0.42857142857142855,True
+Chainalysis,Overall,eligible_observations,24,24,True
+Chainalysis,Overall,mention_numerator,12,12,True
+Chainalysis,Overall,mention_rate,0.5,0.5,True
+Chainalysis,Overall,recommendation_numerator,11,11,True
+Chainalysis,Overall,recommendation_rate,0.4583,0.4583333333333333,True
+Chainalysis,Overall,first_choice_numerator,8,8,True
+Chainalysis,Overall,first_choice_rate,0.3333,0.3333333333333333,True
+Chainalysis,Overall,citation_numerator,5,5,True
+Chainalysis,Overall,citation_rate,0.2083,0.20833333333333334,True
+Chainalysis,Overall,owned_citation_numerator,2,2,True
+Chainalysis,Overall,owned_citation_rate,0.0833,0.08333333333333333,True
+Chainalysis,Overall,all_query_mentions,24,24,True
+Chainalysis,Overall,all_query_recommendations,20,20,True
+Chainalysis,Overall,commercial_recommendation_numerator,5,5,True
+Chainalysis,Overall,commercial_eligible_denominator,14,14,True
+Chainalysis,Overall,commercial_recommendation_rate,0.3571,0.35714285714285715,True
+Chainalysis,Overall,cross_engine_both_numerator,6,6,True
+Chainalysis,Overall,matched_query_denominator,50,50,True
+Chainalysis,Overall,cross_engine_visibility_share,0.12,0.12,True
+Circle,ChatGPT,eligible_observations,35,35,True
+Circle,ChatGPT,mention_numerator,15,15,True
+Circle,ChatGPT,mention_rate,0.4286,0.42857142857142855,True
+Circle,ChatGPT,recommendation_numerator,15,15,True
+Circle,ChatGPT,recommendation_rate,0.4286,0.42857142857142855,True
+Circle,ChatGPT,first_choice_numerator,2,2,True
+Circle,ChatGPT,first_choice_rate,0.0571,0.05714285714285714,True
+Circle,ChatGPT,citation_numerator,7,7,True
+Circle,ChatGPT,citation_rate,0.2,0.2,True
+Circle,ChatGPT,owned_citation_numerator,1,1,True
+Circle,ChatGPT,owned_citation_rate,0.0286,0.02857142857142857,True
+Circle,ChatGPT,all_query_mentions,16,16,True
+Circle,ChatGPT,all_query_recommendations,16,16,True
+Circle,ChatGPT,commercial_recommendation_numerator,10,10,True
+Circle,ChatGPT,commercial_eligible_denominator,21,21,True
+Circle,ChatGPT,commercial_recommendation_rate,0.4762,0.47619047619047616,True
+Circle,Gemini,eligible_observations,35,35,True
+Circle,Gemini,mention_numerator,10,10,True
+Circle,Gemini,mention_rate,0.2857,0.2857142857142857,True
+Circle,Gemini,recommendation_numerator,10,10,True
+Circle,Gemini,recommendation_rate,0.2857,0.2857142857142857,True
+Circle,Gemini,first_choice_numerator,2,2,True
+Circle,Gemini,first_choice_rate,0.0571,0.05714285714285714,True
+Circle,Gemini,citation_numerator,2,2,True
+Circle,Gemini,citation_rate,0.0571,0.05714285714285714,True
+Circle,Gemini,owned_citation_numerator,0,0,True
+Circle,Gemini,owned_citation_rate,0.0,0.0,True
+Circle,Gemini,all_query_mentions,11,11,True
+Circle,Gemini,all_query_recommendations,11,11,True
+Circle,Gemini,commercial_recommendation_numerator,8,8,True
+Circle,Gemini,commercial_eligible_denominator,21,21,True
+Circle,Gemini,commercial_recommendation_rate,0.381,0.38095238095238093,True
+Circle,Overall,eligible_observations,70,70,True
+Circle,Overall,mention_numerator,25,25,True
+Circle,Overall,mention_rate,0.3571,0.35714285714285715,True
+Circle,Overall,recommendation_numerator,25,25,True
+Circle,Overall,recommendation_rate,0.3571,0.35714285714285715,True
+Circle,Overall,first_choice_numerator,4,4,True
+Circle,Overall,first_choice_rate,0.0571,0.05714285714285714,True
+Circle,Overall,citation_numerator,9,9,True
+Circle,Overall,citation_rate,0.1286,0.12857142857142856,True
+Circle,Overall,owned_citation_numerator,1,1,True
+Circle,Overall,owned_citation_rate,0.0143,0.014285714285714285,True
+Circle,Overall,all_query_mentions,27,27,True
+Circle,Overall,all_query_recommendations,27,27,True
+Circle,Overall,commercial_recommendation_numerator,18,18,True
+Circle,Overall,commercial_eligible_denominator,42,42,True
+Circle,Overall,commercial_recommendation_rate,0.4286,0.42857142857142855,True
+Circle,Overall,cross_engine_both_numerator,10,10,True
+Circle,Overall,matched_query_denominator,50,50,True
+Circle,Overall,cross_engine_visibility_share,0.2,0.2,True
+Copper,ChatGPT,eligible_observations,19,19,True
+Copper,ChatGPT,mention_numerator,14,14,True
+Copper,ChatGPT,mention_rate,0.7368,0.7368421052631579,True
+Copper,ChatGPT,recommendation_numerator,13,13,True
+Copper,ChatGPT,recommendation_rate,0.6842,0.6842105263157895,True
+Copper,ChatGPT,first_choice_numerator,0,0,True
+Copper,ChatGPT,first_choice_rate,0.0,0.0,True
+Copper,ChatGPT,citation_numerator,8,8,True
+Copper,ChatGPT,citation_rate,0.4211,0.42105263157894735,True
+Copper,ChatGPT,owned_citation_numerator,1,1,True
+Copper,ChatGPT,owned_citation_rate,0.0526,0.05263157894736842,True
+Copper,ChatGPT,all_query_mentions,15,15,True
+Copper,ChatGPT,all_query_recommendations,14,14,True
+Copper,ChatGPT,commercial_recommendation_numerator,9,9,True
+Copper,ChatGPT,commercial_eligible_denominator,12,12,True
+Copper,ChatGPT,commercial_recommendation_rate,0.75,0.75,True
+Copper,Gemini,eligible_observations,19,19,True
+Copper,Gemini,mention_numerator,14,14,True
+Copper,Gemini,mention_rate,0.7368,0.7368421052631579,True
+Copper,Gemini,recommendation_numerator,13,13,True
+Copper,Gemini,recommendation_rate,0.6842,0.6842105263157895,True
+Copper,Gemini,first_choice_numerator,1,1,True
+Copper,Gemini,first_choice_rate,0.0526,0.05263157894736842,True
+Copper,Gemini,citation_numerator,2,2,True
+Copper,Gemini,citation_rate,0.1053,0.10526315789473684,True
+Copper,Gemini,owned_citation_numerator,0,0,True
+Copper,Gemini,owned_citation_rate,0.0,0.0,True
+Copper,Gemini,all_query_mentions,16,16,True
+Copper,Gemini,all_query_recommendations,15,15,True
+Copper,Gemini,commercial_recommendation_numerator,9,9,True
+Copper,Gemini,commercial_eligible_denominator,12,12,True
+Copper,Gemini,commercial_recommendation_rate,0.75,0.75,True
+Copper,Overall,eligible_observations,38,38,True
+Copper,Overall,mention_numerator,28,28,True
+Copper,Overall,mention_rate,0.7368,0.7368421052631579,True
+Copper,Overall,recommendation_numerator,26,26,True
+Copper,Overall,recommendation_rate,0.6842,0.6842105263157895,True
+Copper,Overall,first_choice_numerator,1,1,True
+Copper,Overall,first_choice_rate,0.0263,0.02631578947368421,True
+Copper,Overall,citation_numerator,10,10,True
+Copper,Overall,citation_rate,0.2632,0.2631578947368421,True
+Copper,Overall,owned_citation_numerator,1,1,True
+Copper,Overall,owned_citation_rate,0.0263,0.02631578947368421,True
+Copper,Overall,all_query_mentions,31,31,True
+Copper,Overall,all_query_recommendations,29,29,True
+Copper,Overall,commercial_recommendation_numerator,18,18,True
+Copper,Overall,commercial_eligible_denominator,24,24,True
+Copper,Overall,commercial_recommendation_rate,0.75,0.75,True
+Copper,Overall,cross_engine_both_numerator,14,14,True
+Copper,Overall,matched_query_denominator,50,50,True
+Copper,Overall,cross_engine_visibility_share,0.28,0.28,True
+Fireblocks,ChatGPT,eligible_observations,45,45,True
+Fireblocks,ChatGPT,mention_numerator,37,37,True
+Fireblocks,ChatGPT,mention_rate,0.8222,0.8222222222222222,True
+Fireblocks,ChatGPT,recommendation_numerator,36,36,True
+Fireblocks,ChatGPT,recommendation_rate,0.8,0.8,True
+Fireblocks,ChatGPT,first_choice_numerator,16,16,True
+Fireblocks,ChatGPT,first_choice_rate,0.3556,0.35555555555555557,True
+Fireblocks,ChatGPT,citation_numerator,27,27,True
+Fireblocks,ChatGPT,citation_rate,0.6,0.6,True
+Fireblocks,ChatGPT,owned_citation_numerator,16,16,True
+Fireblocks,ChatGPT,owned_citation_rate,0.3556,0.35555555555555557,True
+Fireblocks,ChatGPT,all_query_mentions,37,37,True
+Fireblocks,ChatGPT,all_query_recommendations,36,36,True
+Fireblocks,ChatGPT,commercial_recommendation_numerator,23,23,True
+Fireblocks,ChatGPT,commercial_eligible_denominator,26,26,True
+Fireblocks,ChatGPT,commercial_recommendation_rate,0.8846,0.8846153846153846,True
+Fireblocks,Gemini,eligible_observations,45,45,True
+Fireblocks,Gemini,mention_numerator,35,35,True
+Fireblocks,Gemini,mention_rate,0.7778,0.7777777777777778,True
+Fireblocks,Gemini,recommendation_numerator,34,34,True
+Fireblocks,Gemini,recommendation_rate,0.7556,0.7555555555555555,True
+Fireblocks,Gemini,first_choice_numerator,7,7,True
+Fireblocks,Gemini,first_choice_rate,0.1556,0.15555555555555556,True
+Fireblocks,Gemini,citation_numerator,5,5,True
+Fireblocks,Gemini,citation_rate,0.1111,0.1111111111111111,True
+Fireblocks,Gemini,owned_citation_numerator,1,1,True
+Fireblocks,Gemini,owned_citation_rate,0.0222,0.022222222222222223,True
+Fireblocks,Gemini,all_query_mentions,35,35,True
+Fireblocks,Gemini,all_query_recommendations,34,34,True
+Fireblocks,Gemini,commercial_recommendation_numerator,22,22,True
+Fireblocks,Gemini,commercial_eligible_denominator,26,26,True
+Fireblocks,Gemini,commercial_recommendation_rate,0.8462,0.8461538461538461,True
+Fireblocks,Overall,eligible_observations,90,90,True
+Fireblocks,Overall,mention_numerator,72,72,True
+Fireblocks,Overall,mention_rate,0.8,0.8,True
+Fireblocks,Overall,recommendation_numerator,70,70,True
+Fireblocks,Overall,recommendation_rate,0.7778,0.7777777777777778,True
+Fireblocks,Overall,first_choice_numerator,23,23,True
+Fireblocks,Overall,first_choice_rate,0.2556,0.25555555555555554,True
+Fireblocks,Overall,citation_numerator,32,32,True
+Fireblocks,Overall,citation_rate,0.3556,0.35555555555555557,True
+Fireblocks,Overall,owned_citation_numerator,17,17,True
+Fireblocks,Overall,owned_citation_rate,0.1889,0.18888888888888888,True
+Fireblocks,Overall,all_query_mentions,72,72,True
+Fireblocks,Overall,all_query_recommendations,70,70,True
+Fireblocks,Overall,commercial_recommendation_numerator,45,45,True
+Fireblocks,Overall,commercial_eligible_denominator,52,52,True
+Fireblocks,Overall,commercial_recommendation_rate,0.8654,0.8653846153846154,True
+Fireblocks,Overall,cross_engine_both_numerator,34,34,True
+Fireblocks,Overall,matched_query_denominator,50,50,True
+Fireblocks,Overall,cross_engine_visibility_share,0.68,0.68,True
+Ondo,ChatGPT,eligible_observations,17,17,True
+Ondo,ChatGPT,mention_numerator,1,1,True
+Ondo,ChatGPT,mention_rate,0.0588,0.058823529411764705,True
+Ondo,ChatGPT,recommendation_numerator,1,1,True
+Ondo,ChatGPT,recommendation_rate,0.0588,0.058823529411764705,True
+Ondo,ChatGPT,first_choice_numerator,1,1,True
+Ondo,ChatGPT,first_choice_rate,0.0588,0.058823529411764705,True
+Ondo,ChatGPT,citation_numerator,0,0,True
+Ondo,ChatGPT,citation_rate,0.0,0.0,True
+Ondo,ChatGPT,owned_citation_numerator,0,0,True
+Ondo,ChatGPT,owned_citation_rate,0.0,0.0,True
+Ondo,ChatGPT,all_query_mentions,1,1,True
+Ondo,ChatGPT,all_query_recommendations,1,1,True
+Ondo,ChatGPT,commercial_recommendation_numerator,1,1,True
+Ondo,ChatGPT,commercial_eligible_denominator,10,10,True
+Ondo,ChatGPT,commercial_recommendation_rate,0.1,0.1,True
+Ondo,Gemini,eligible_observations,17,17,True
+Ondo,Gemini,mention_numerator,3,3,True
+Ondo,Gemini,mention_rate,0.1765,0.17647058823529413,True
+Ondo,Gemini,recommendation_numerator,3,3,True
+Ondo,Gemini,recommendation_rate,0.1765,0.17647058823529413,True
+Ondo,Gemini,first_choice_numerator,1,1,True
+Ondo,Gemini,first_choice_rate,0.0588,0.058823529411764705,True
+Ondo,Gemini,citation_numerator,1,1,True
+Ondo,Gemini,citation_rate,0.0588,0.058823529411764705,True
+Ondo,Gemini,owned_citation_numerator,0,0,True
+Ondo,Gemini,owned_citation_rate,0.0,0.0,True
+Ondo,Gemini,all_query_mentions,3,3,True
+Ondo,Gemini,all_query_recommendations,3,3,True
+Ondo,Gemini,commercial_recommendation_numerator,2,2,True
+Ondo,Gemini,commercial_eligible_denominator,10,10,True
+Ondo,Gemini,commercial_recommendation_rate,0.2,0.2,True
+Ondo,Overall,eligible_observations,34,34,True
+Ondo,Overall,mention_numerator,4,4,True
+Ondo,Overall,mention_rate,0.1176,0.11764705882352941,True
+Ondo,Overall,recommendation_numerator,4,4,True
+Ondo,Overall,recommendation_rate,0.1176,0.11764705882352941,True
+Ondo,Overall,first_choice_numerator,2,2,True
+Ondo,Overall,first_choice_rate,0.0588,0.058823529411764705,True
+Ondo,Overall,citation_numerator,1,1,True
+Ondo,Overall,citation_rate,0.0294,0.029411764705882353,True
+Ondo,Overall,owned_citation_numerator,0,0,True
+Ondo,Overall,owned_citation_rate,0.0,0.0,True
+Ondo,Overall,all_query_mentions,4,4,True
+Ondo,Overall,all_query_recommendations,4,4,True
+Ondo,Overall,commercial_recommendation_numerator,3,3,True
+Ondo,Overall,commercial_eligible_denominator,20,20,True
+Ondo,Overall,commercial_recommendation_rate,0.15,0.15,True
+Ondo,Overall,cross_engine_both_numerator,1,1,True
+Ondo,Overall,matched_query_denominator,50,50,True
+Ondo,Overall,cross_engine_visibility_share,0.02,0.02,True
+QuickNode,ChatGPT,eligible_observations,12,12,True
+QuickNode,ChatGPT,mention_numerator,5,5,True
+QuickNode,ChatGPT,mention_rate,0.4167,0.4166666666666667,True
+QuickNode,ChatGPT,recommendation_numerator,5,5,True
+QuickNode,ChatGPT,recommendation_rate,0.4167,0.4166666666666667,True
+QuickNode,ChatGPT,first_choice_numerator,1,1,True
+QuickNode,ChatGPT,first_choice_rate,0.0833,0.08333333333333333,True
+QuickNode,ChatGPT,citation_numerator,4,4,True
+QuickNode,ChatGPT,citation_rate,0.3333,0.3333333333333333,True
+QuickNode,ChatGPT,owned_citation_numerator,3,3,True
+QuickNode,ChatGPT,owned_citation_rate,0.25,0.25,True
+QuickNode,ChatGPT,all_query_mentions,6,6,True
+QuickNode,ChatGPT,all_query_recommendations,6,6,True
+QuickNode,ChatGPT,commercial_recommendation_numerator,3,3,True
+QuickNode,ChatGPT,commercial_eligible_denominator,8,8,True
+QuickNode,ChatGPT,commercial_recommendation_rate,0.375,0.375,True
+QuickNode,Gemini,eligible_observations,12,12,True
+QuickNode,Gemini,mention_numerator,4,4,True
+QuickNode,Gemini,mention_rate,0.3333,0.3333333333333333,True
+QuickNode,Gemini,recommendation_numerator,4,4,True
+QuickNode,Gemini,recommendation_rate,0.3333,0.3333333333333333,True
+QuickNode,Gemini,first_choice_numerator,0,0,True
+QuickNode,Gemini,first_choice_rate,0.0,0.0,True
+QuickNode,Gemini,citation_numerator,2,2,True
+QuickNode,Gemini,citation_rate,0.1667,0.16666666666666666,True
+QuickNode,Gemini,owned_citation_numerator,0,0,True
+QuickNode,Gemini,owned_citation_rate,0.0,0.0,True
+QuickNode,Gemini,all_query_mentions,7,7,True
+QuickNode,Gemini,all_query_recommendations,7,7,True
+QuickNode,Gemini,commercial_recommendation_numerator,2,2,True
+QuickNode,Gemini,commercial_eligible_denominator,8,8,True
+QuickNode,Gemini,commercial_recommendation_rate,0.25,0.25,True
+QuickNode,Overall,eligible_observations,24,24,True
+QuickNode,Overall,mention_numerator,9,9,True
+QuickNode,Overall,mention_rate,0.375,0.375,True
+QuickNode,Overall,recommendation_numerator,9,9,True
+QuickNode,Overall,recommendation_rate,0.375,0.375,True
+QuickNode,Overall,first_choice_numerator,1,1,True
+QuickNode,Overall,first_choice_rate,0.0417,0.041666666666666664,True
+QuickNode,Overall,citation_numerator,6,6,True
+QuickNode,Overall,citation_rate,0.25,0.25,True
+QuickNode,Overall,owned_citation_numerator,3,3,True
+QuickNode,Overall,owned_citation_rate,0.125,0.125,True
+QuickNode,Overall,all_query_mentions,13,13,True
+QuickNode,Overall,all_query_recommendations,13,13,True
+QuickNode,Overall,commercial_recommendation_numerator,5,5,True
+QuickNode,Overall,commercial_eligible_denominator,16,16,True
+QuickNode,Overall,commercial_recommendation_rate,0.3125,0.3125,True
+QuickNode,Overall,cross_engine_both_numerator,5,5,True
+QuickNode,Overall,matched_query_denominator,50,50,True
+QuickNode,Overall,cross_engine_visibility_share,0.1,0.1,True

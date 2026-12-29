@@ -1,0 +1,223 @@
+category,company,recommendation_answers,answer_denominator,is_category_leader
+Blockchain infrastructure and APIs,Alchemy,9,10,True
+Blockchain infrastructure and APIs,QuickNode,9,10,True
+Blockchain infrastructure and APIs,Chainstack,6,10,False
+Blockchain infrastructure and APIs,Ankr,4,10,False
+Blockchain infrastructure and APIs,Blockdaemon,4,10,False
+Blockchain infrastructure and APIs,Infura,4,10,False
+Blockchain infrastructure and APIs,Helius,3,10,False
+Blockchain infrastructure and APIs,Anchorage Digital,2,10,False
+Blockchain infrastructure and APIs,BVNK,2,10,False
+Blockchain infrastructure and APIs,Bridge,2,10,False
+Blockchain infrastructure and APIs,Circle,2,10,False
+Blockchain infrastructure and APIs,Fireblocks,2,10,False
+Blockchain infrastructure and APIs,Moralis,2,10,False
+Blockchain infrastructure and APIs,Chainalysis,1,10,False
+Blockchain infrastructure and APIs,Coinbase,1,10,False
+Blockchain infrastructure and APIs,GetBlock,1,10,False
+Blockchain infrastructure and APIs,Ledger Enterprise,1,10,False
+Blockchain infrastructure and APIs,Paxos,1,10,False
+Blockchain infrastructure and APIs,R3,1,10,False
+Blockchain infrastructure and APIs,TRM Labs,1,10,False
+Blockchain infrastructure and APIs,Turnkey,1,10,False
+Blockchain infrastructure and APIs,Zero Hash,1,10,False
+Commercial comparison and buyer intent,Fireblocks,10,10,True
+Commercial comparison and buyer intent,BitGo,8,10,False
+Commercial comparison and buyer intent,Anchorage Digital,5,10,False
+Commercial comparison and buyer intent,Circle,5,10,False
+Commercial comparison and buyer intent,BVNK,4,10,False
+Commercial comparison and buyer intent,Bridge,4,10,False
+Commercial comparison and buyer intent,Coinbase,4,10,False
+Commercial comparison and buyer intent,Copper,4,10,False
+Commercial comparison and buyer intent,Paxos,4,10,False
+Commercial comparison and buyer intent,Chainalysis,3,10,False
+Commercial comparison and buyer intent,Cobo,3,10,False
+Commercial comparison and buyer intent,Ripple,3,10,False
+Commercial comparison and buyer intent,Stripe,3,10,False
+Commercial comparison and buyer intent,Zero Hash,3,10,False
+Commercial comparison and buyer intent,Alchemy,2,10,False
+Commercial comparison and buyer intent,Brale,2,10,False
+Commercial comparison and buyer intent,Elliptic,2,10,False
+Commercial comparison and buyer intent,Fidelity Digital Assets,2,10,False
+Commercial comparison and buyer intent,Gemini Custody,2,10,False
+Commercial comparison and buyer intent,Privy,2,10,False
+Commercial comparison and buyer intent,QuickNode,2,10,False
+Commercial comparison and buyer intent,TRM Labs,2,10,False
+Commercial comparison and buyer intent,Taurus,2,10,False
+Commercial comparison and buyer intent,Turnkey,2,10,False
+Commercial comparison and buyer intent,Blockdaemon,1,10,False
+Commercial comparison and buyer intent,Dfns,1,10,False
+Commercial comparison and buyer intent,Dynamic,1,10,False
+Commercial comparison and buyer intent,Fordefi,1,10,False
+Commercial comparison and buyer intent,Komainu,1,10,False
+Commercial comparison and buyer intent,Ledger Enterprise,1,10,False
+Commercial comparison and buyer intent,Magic,1,10,False
+Commercial comparison and buyer intent,MoonPay,1,10,False
+Commercial comparison and buyer intent,Ramp,1,10,False
+Commercial comparison and buyer intent,Utila,1,10,False
+Commercial comparison and buyer intent,Zodia Custody,1,10,False
+"Compliance, AML and blockchain intelligence",Chainalysis,10,10,True
+"Compliance, AML and blockchain intelligence",Elliptic,10,10,True
+"Compliance, AML and blockchain intelligence",Merkle Science,9,10,False
+"Compliance, AML and blockchain intelligence",TRM Labs,9,10,False
+"Compliance, AML and blockchain intelligence",Scorechain,7,10,False
+"Compliance, AML and blockchain intelligence",Notabene,5,10,False
+"Compliance, AML and blockchain intelligence",Sumsub,4,10,False
+"Compliance, AML and blockchain intelligence",Bridge,3,10,False
+"Compliance, AML and blockchain intelligence",Crystal Blockchain,2,10,False
+"Compliance, AML and blockchain intelligence",Circle,1,10,False
+"Compliance, AML and blockchain intelligence",Solidus Labs,1,10,False
+"Compliance, AML and blockchain intelligence",Turnkey,1,10,False
+Crypto payments,BVNK,10,10,True
+Crypto payments,Bridge,9,10,False
+Crypto payments,Fireblocks,9,10,False
+Crypto payments,Stripe,8,10,False
+Crypto payments,Circle,6,10,False
+Crypto payments,Zero Hash,6,10,False
+Crypto payments,BitPay,4,10,False
+Crypto payments,Coinbase,4,10,False
+Crypto payments,Anchorage Digital,2,10,False
+Crypto payments,BitGo,2,10,False
+Crypto payments,Ledger Enterprise,2,10,False
+Crypto payments,MoonPay,2,10,False
+Crypto payments,Alchemy,1,10,False
+Crypto payments,Brale,1,10,False
+Crypto payments,Chainalysis,1,10,False
+Crypto payments,Cobo,1,10,False
+Crypto payments,CoinGate,1,10,False
+Crypto payments,Dynamic,1,10,False
+Crypto payments,Elliptic,1,10,False
+Crypto payments,Notabene,1,10,False
+Crypto payments,QuickNode,1,10,False
+Crypto payments,Ripple,1,10,False
+Crypto payments,Tether,1,10,False
+Crypto payments,Utila,1,10,False
+Custody,Anchorage Digital,10,10,True
+Custody,Fireblocks,9,10,False
+Custody,BitGo,7,10,False
+Custody,Copper,6,10,False
+Custody,Fidelity Digital Assets,6,10,False
+Custody,Coinbase,5,10,False
+Custody,Zodia Custody,4,10,False
+Custody,Komainu,3,10,False
+Custody,Ripple,3,10,False
+Custody,Hex Trust,2,10,False
+Custody,Sygnum,2,10,False
+Custody,Taurus,2,10,False
+Custody,Alchemy,1,10,False
+Custody,Fireblocks Trust Company,1,10,False
+Custody,Ledger Enterprise,1,10,False
+Custody,Turnkey,1,10,False
+Institutional trading and settlement,Fireblocks,9,10,True
+Institutional trading and settlement,Copper,8,10,False
+Institutional trading and settlement,BitGo,7,10,False
+Institutional trading and settlement,Coinbase,6,10,False
+Institutional trading and settlement,Anchorage Digital,5,10,False
+Institutional trading and settlement,FalconX,4,10,False
+Institutional trading and settlement,Ledger Enterprise,4,10,False
+Institutional trading and settlement,Ripple,4,10,False
+Institutional trading and settlement,Talos,4,10,False
+Institutional trading and settlement,Chainalysis,3,10,False
+Institutional trading and settlement,Hidden Road,3,10,False
+Institutional trading and settlement,Bridge,2,10,False
+Institutional trading and settlement,Circle,2,10,False
+Institutional trading and settlement,Elliptic,2,10,False
+Institutional trading and settlement,Fordefi,2,10,False
+Institutional trading and settlement,Alchemy,1,10,False
+Institutional trading and settlement,BVNK,1,10,False
+Institutional trading and settlement,Blockdaemon,1,10,False
+Institutional trading and settlement,Cobo,1,10,False
+Institutional trading and settlement,Dfns,1,10,False
+Institutional trading and settlement,Komainu,1,10,False
+Institutional trading and settlement,Kraken Institutional,1,10,False
+Institutional trading and settlement,Notabene,1,10,False
+Institutional trading and settlement,Paxos,1,10,False
+Institutional trading and settlement,QuickNode,1,10,False
+Institutional trading and settlement,TRM Labs,1,10,False
+Institutional trading and settlement,Zero Hash,1,10,False
+Security,Fireblocks,9,10,True
+Security,Copper,8,10,False
+Security,BitGo,7,10,False
+Security,Anchorage Digital,6,10,False
+Security,Fordefi,5,10,False
+Security,Cobo,4,10,False
+Security,Dfns,4,10,False
+Security,Turnkey,3,10,False
+Security,Alchemy,2,10,False
+Security,Coinbase,2,10,False
+Security,Elliptic,2,10,False
+Security,Ledger Enterprise,2,10,False
+Security,Utila,2,10,False
+Security,Blockaid,1,10,False
+Security,Blockdaemon,1,10,False
+Security,Chainalysis,1,10,False
+Security,Dynamic,1,10,False
+Security,Fidelity Digital Assets,1,10,False
+Security,Gemini Custody,1,10,False
+Security,Ripple,1,10,False
+Security,Taurus,1,10,False
+Security,Zodia Custody,1,10,False
+Stablecoin infrastructure,Bridge,9,10,True
+Stablecoin infrastructure,BVNK,8,10,False
+Stablecoin infrastructure,Circle,8,10,False
+Stablecoin infrastructure,Fireblocks,7,10,False
+Stablecoin infrastructure,Paxos,7,10,False
+Stablecoin infrastructure,Zero Hash,7,10,False
+Stablecoin infrastructure,Stripe,6,10,False
+Stablecoin infrastructure,Brale,5,10,False
+Stablecoin infrastructure,Ledger Enterprise,2,10,False
+Stablecoin infrastructure,Turnkey,2,10,False
+Stablecoin infrastructure,Anchorage Digital,1,10,False
+Stablecoin infrastructure,Chainalysis,1,10,False
+Stablecoin infrastructure,Cobo,1,10,False
+Stablecoin infrastructure,Dynamic,1,10,False
+Stablecoin infrastructure,Elliptic,1,10,False
+Stablecoin infrastructure,M0,1,10,False
+Stablecoin infrastructure,MoonPay,1,10,False
+Stablecoin infrastructure,Notabene,1,10,False
+Stablecoin infrastructure,Privy,1,10,False
+Stablecoin infrastructure,Ripple,1,10,False
+Stablecoin infrastructure,Sumsub,1,10,False
+Stablecoin infrastructure,TRM Labs,1,10,False
+Stablecoin infrastructure,Transak,1,10,False
+Stablecoin infrastructure,Worldpay,1,10,False
+Tokenization and real-world assets,Securitize,7,10,True
+Tokenization and real-world assets,Tokeny,6,10,False
+Tokenization and real-world assets,Fireblocks,5,10,False
+Tokenization and real-world assets,Centrifuge,4,10,False
+Tokenization and real-world assets,Maple,4,10,False
+Tokenization and real-world assets,Ondo,4,10,False
+Tokenization and real-world assets,BitGo,3,10,False
+Tokenization and real-world assets,Ledger Enterprise,3,10,False
+Tokenization and real-world assets,Taurus,3,10,False
+Tokenization and real-world assets,Anchorage Digital,2,10,False
+Tokenization and real-world assets,Backed,2,10,False
+Tokenization and real-world assets,Polymesh,2,10,False
+Tokenization and real-world assets,Stellar,2,10,False
+Tokenization and real-world assets,Superstate,2,10,False
+Tokenization and real-world assets,Turnkey,2,10,False
+Tokenization and real-world assets,Blockdaemon,1,10,False
+Tokenization and real-world assets,Bridge,1,10,False
+Tokenization and real-world assets,Circle,1,10,False
+Tokenization and real-world assets,Coinbase,1,10,False
+Tokenization and real-world assets,Copper,1,10,False
+Tokenization and real-world assets,OpenEden,1,10,False
+Tokenization and real-world assets,R3,1,10,False
+Wallet infrastructure,Fireblocks,10,10,True
+Wallet infrastructure,Turnkey,7,10,False
+Wallet infrastructure,Ledger Enterprise,6,10,False
+Wallet infrastructure,Dfns,5,10,False
+Wallet infrastructure,Anchorage Digital,4,10,False
+Wallet infrastructure,BitGo,4,10,False
+Wallet infrastructure,Privy,4,10,False
+Wallet infrastructure,Cobo,3,10,False
+Wallet infrastructure,Fordefi,3,10,False
+Wallet infrastructure,Circle,2,10,False
+Wallet infrastructure,Coinbase,2,10,False
+Wallet infrastructure,Copper,2,10,False
+Wallet infrastructure,Blockdaemon,1,10,False
+Wallet infrastructure,Dynamic,1,10,False
+Wallet infrastructure,Magic,1,10,False
+Wallet infrastructure,Paxos,1,10,False
+Wallet infrastructure,Taurus,1,10,False
+Wallet infrastructure,Utila,1,10,False

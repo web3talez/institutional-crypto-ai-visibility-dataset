@@ -1,0 +1,666 @@
+[
+  {
+    "base_url": "https://www.agioratings.io/insights/best-crypto-custodians-for-institutions-ranked-by-default-risk-q1-2026",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 11,
+    "distinct_answers": 2,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://www.alchemy.com/dapps/best/custody-solutions",
+    "first_occurrence_page_type": "Product page",
+    "all_occurrence_page_types": "[\"Product page\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 2,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.crypto-finance.com/custody/",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://milkroad.com/security/custody/",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 5,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.openfort.io/blog/crypto-custody-providers",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.cobo.com/post/2026-guide-to-the-most-reliable-stablecoin-payments-providers",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 5,
+    "distinct_answers": 2,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.crossmint.com/learn/stablecoin-settlement-platforms-in-2026",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.moderntreasury.com/learn/top-stablecoin-issuers",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.getivy.io/stablecoins/stablecoin-companies",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.triple-a.io/blog/top-stablecoins",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://clear.bank/learn/insights/stablecoin-payments",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://stripe.com/resources/more/who-issues-stablecoins",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://www.crossmint.com/learn/what-is-stablecoin-infrastructure",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Documentation\", \"Learning center or educational article\"]",
+    "citation_occurrences": 6,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://stripe.com/resources/more/stablecoin-payments-infrastructure",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://www.openfort.io/stablecoin-payment-infrastructure",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://chain.link/article/institutional-tokenization",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://blocsys.com/institutional-tokenization-revolution-in-banking/",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Regulatory or compliance page\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.blockdaemon.com/blog/tokenization-infrastructure-design-considerations",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://coingape.com/best-real-world-asset-rwa-tokenization-platforms/",
+    "first_occurrence_page_type": "Research report",
+    "all_occurrence_page_types": "[\"Other\", \"Research report\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://alphagrowth.io/ondo-finance/competitors",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.kucoin.com/knowledge-base/Review/what-is-the-difference-between-rwa-platforms-ondo-vs-centrifuge",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://thesignal.directory/intelligence/rwa-tokenization-platforms-compared-2026",
+    "first_occurrence_page_type": "Comparison page",
+    "all_occurrence_page_types": "[\"Comparison page\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.marketbeat.com/stocks/LON/ONDO/competitors-and-alternatives/",
+    "first_occurrence_page_type": "Comparison page",
+    "all_occurrence_page_types": "[\"Comparison page\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.bvnk.com/blog/best-crypto-payment-gateway",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 5,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.triple-a.io/blog/best-crypto-payment-gateways",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 4,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.meshpay.com/blog/crypto-payment-gateway-api-for-developers",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 4,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.goodfirms.co/stablecoin-infrastructure-software/blog/stablecoin-infrastructure-providers-features-pricing",
+    "first_occurrence_page_type": "Pricing page",
+    "all_occurrence_page_types": "[\"Pricing page\"]",
+    "citation_occurrences": 7,
+    "distinct_answers": 2,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://passimpay.io/en/news/top-crypto-payment-gateway-companies",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Documentation\", \"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://beycanpress.com/crypto-payment-gateway-fees/",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://aurpay.net/aurspace/crypto-payment-gateway-comparison-2026/",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.trmlabs.com/glossary/transaction-monitoring",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://dojah.io/blog/crypto-transaction-monitoring",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://sumsub.com/crypto-monitoring/",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://www.elliptic.co/",
+    "first_occurrence_page_type": "Homepage",
+    "all_occurrence_page_types": "[\"Homepage\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.scorechain.com/resources/crypto-glossary/best-crypto-aml-software-2025",
+    "first_occurrence_page_type": "Research report",
+    "all_occurrence_page_types": "[\"Research report\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://uqudo.com/crypto/",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://sphinxhq.com/blog-posts/top-crypto-compliance-software-2026",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.g2.com/products/chainalysis-kyt/competitors/alternatives",
+    "first_occurrence_page_type": "Comparison page",
+    "all_occurrence_page_types": "[\"Comparison page\"]",
+    "citation_occurrences": 7,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.reddit.com/r/AMLCompliance/comments/1pb8ao7/free_alternatives_to_chainalysisellipticcrystal/",
+    "first_occurrence_page_type": "Comparison page",
+    "all_occurrence_page_types": "[\"Comparison page\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://dysnix.com/blog/crypto-trading-infrastructure-providers",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 5,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/the-technology-behind-institutional-crypto-settlement",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 4,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://chain.link/article/institutional-cross-chain-settlement",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 5,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://www.liquidmercury.com/resources/crypto-prime-brokerage",
+    "first_occurrence_page_type": "Research report",
+    "all_occurrence_page_types": "[\"Other\", \"Research report\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://ripple.com/products/prime-brokerage/",
+    "first_occurrence_page_type": "Product page",
+    "all_occurrence_page_types": "[\"Product page\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://beincrypto.com/learn/how-crypto-prime-brokerage-works/",
+    "first_occurrence_page_type": "Research report",
+    "all_occurrence_page_types": "[\"Learning center or educational article\", \"Research report\"]",
+    "citation_occurrences": 5,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://ventionteams.com/fintech/blockchain/guide",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 4,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://hedera.com/learning/blockchain-in-fintech/",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://defiprime.com/alchemy-vs-quicknode",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.dwellir.com/blog/best-rpc-node-providers",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 6,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.alchemy.com/overviews/alchemy-vs-quicknode",
+    "first_occurrence_page_type": "Documentation",
+    "all_occurrence_page_types": "[\"Documentation\", \"Product page\"]",
+    "citation_occurrences": 5,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://www.alchemy.com/overviews/free-ethereum-rpc",
+    "first_occurrence_page_type": "Product page",
+    "all_occurrence_page_types": "[\"Product page\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.blockchain.com/institutional/nodes-as-a-service",
+    "first_occurrence_page_type": "Documentation",
+    "all_occurrence_page_types": "[\"Documentation\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.alchemy.com/overviews/blockchain-node-providers",
+    "first_occurrence_page_type": "Product page",
+    "all_occurrence_page_types": "[\"Product page\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://cryptoapis.io/blog/69-blockchain-nodes-explained",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.fluidrwa.com/vendors/node-as-a-service-rpc-providers",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://finestel.com/blog/best-rpc-providers-for-trading/",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://coinstats.app/blog/best-rpc-node-providers-for-developers-guide-reviewed/",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://getblock.io/blog/best-rpc-node-providers-2026/",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://dysnix.com/blog/solana-node-providers",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.fireblocks.com/glossary/embedded-wallets",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://coinme.com/enterprise/fintechs-neobanks",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://ideasoft.io/blog/tech-requirements-and-use-cases-for-crypto-wallets/",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://collectnexchange.com/blog/crypto-wallet-security-your-complete-guide-to-protecting-digital-assets",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://safeheron.com/blog/mpc-solutions-comparison-2025-top-wallets-security-features/",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.cobo.com/post/mpc-vs-multi-sig-choosing-the-right-wallet-security",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Regulatory or compliance page\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://eco.com/support/en/articles/12160099-what-is-the-fireblocks-network-institutional-stablecoin-settlement",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 4,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://bitcoinfoundation.org/news/analysis/best-crypto-custody-providers-2026/",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.goodfirms.co/custody-management-software/blog/crypto-custody-software-features-pricing-comparison",
+    "first_occurrence_page_type": "Pricing page",
+    "all_occurrence_page_types": "[\"Pricing page\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://aminagroup.com/learn/do-banks-custody-crypto/",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.fdic.gov/interagency-statement-crypto-asset-safekeeping.pdf",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.brolabel.io/en/blog/best-crypto-custody-solutions",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://medium.com/@gwrx2005/a-technical-analysis-of-fireblocks-and-comparative-study-with-bitgo-coinbase-custody-and-ledger-9242059121ea",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.cobo.com/post/institutional-crypto-custody-providers",
+    "first_occurrence_page_type": "Regulatory or compliance page",
+    "all_occurrence_page_types": "[\"Other\", \"Regulatory or compliance page\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://onchainden.com/blog/fireblocks-alternatives",
+    "first_occurrence_page_type": "Pricing page",
+    "all_occurrence_page_types": "[\"Comparison page\", \"Pricing page\"]",
+    "citation_occurrences": 7,
+    "distinct_answers": 1,
+    "classification_conflict": true
+  },
+  {
+    "base_url": "https://www.openfort.io/blog/fireblocks-alternatives",
+    "first_occurrence_page_type": "Comparison page",
+    "all_occurrence_page_types": "[\"Comparison page\"]",
+    "citation_occurrences": 14,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.alchemy.com/dapps/alternatives/fireblocks",
+    "first_occurrence_page_type": "Comparison page",
+    "all_occurrence_page_types": "[\"Comparison page\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.bitbond.com/resources/fireblocks-competitors-the-complete-guide-to-digital-asset-custody",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 7,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://dag.com/docs/custody-security/what-custody-fees-do-large-xrp-holders-pay",
+    "first_occurrence_page_type": "Documentation",
+    "all_occurrence_page_types": "[\"Documentation\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://eco.com/support/en/articles/15232571-best-stablecoin-infrastructure-providers-for-b2b-platforms-2026",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 5,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://fuze.finance/blog/best-stablecoin-infrastructure-platforms",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 3,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://www.opendue.com/blog/best-stablecoin-payment-providers",
+    "first_occurrence_page_type": "Learning center or educational article",
+    "all_occurrence_page_types": "[\"Learning center or educational article\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://yellowcard.io/",
+    "first_occurrence_page_type": "Homepage",
+    "all_occurrence_page_types": "[\"Homepage\"]",
+    "citation_occurrences": 1,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  },
+  {
+    "base_url": "https://goldsky.com/fintech",
+    "first_occurrence_page_type": "Other",
+    "all_occurrence_page_types": "[\"Other\"]",
+    "citation_occurrences": 2,
+    "distinct_answers": 1,
+    "classification_conflict": false
+  }
+]

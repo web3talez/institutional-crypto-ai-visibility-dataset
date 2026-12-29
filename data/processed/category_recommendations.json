@@ -1,0 +1,1556 @@
+[
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Alchemy",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "QuickNode",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Chainstack",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Ankr",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Blockdaemon",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Infura",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Helius",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "BVNK",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Bridge",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Circle",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Fireblocks",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Moralis",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Chainalysis",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Coinbase",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "GetBlock",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Paxos",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "R3",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "TRM Labs",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Turnkey",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Blockchain infrastructure and APIs",
+    "company": "Zero Hash",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Fireblocks",
+    "recommendation_answers": 10,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "BitGo",
+    "recommendation_answers": 8,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Circle",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "BVNK",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Bridge",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Coinbase",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Copper",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Paxos",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Chainalysis",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Cobo",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Ripple",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Stripe",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Zero Hash",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Alchemy",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Brale",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Elliptic",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Fidelity Digital Assets",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Gemini Custody",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Privy",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "QuickNode",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "TRM Labs",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Taurus",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Turnkey",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Blockdaemon",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Dfns",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Dynamic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Fordefi",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Komainu",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Magic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "MoonPay",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Ramp",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Utila",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Commercial comparison and buyer intent",
+    "company": "Zodia Custody",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Chainalysis",
+    "recommendation_answers": 10,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Elliptic",
+    "recommendation_answers": 10,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Merkle Science",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "TRM Labs",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Scorechain",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Notabene",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Sumsub",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Bridge",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Crystal Blockchain",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Circle",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Solidus Labs",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Compliance, AML and blockchain intelligence",
+    "company": "Turnkey",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "BVNK",
+    "recommendation_answers": 10,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Bridge",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Fireblocks",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Stripe",
+    "recommendation_answers": 8,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Circle",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Zero Hash",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "BitPay",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Coinbase",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "BitGo",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "MoonPay",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Alchemy",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Brale",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Chainalysis",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Cobo",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "CoinGate",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Dynamic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Elliptic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Notabene",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "QuickNode",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Ripple",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Tether",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Crypto payments",
+    "company": "Utila",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 10,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Custody",
+    "company": "Fireblocks",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "BitGo",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Copper",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Fidelity Digital Assets",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Coinbase",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Zodia Custody",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Komainu",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Ripple",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Hex Trust",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Sygnum",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Taurus",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Alchemy",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Fireblocks Trust Company",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Custody",
+    "company": "Turnkey",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Fireblocks",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Copper",
+    "recommendation_answers": 8,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "BitGo",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Coinbase",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "FalconX",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Ripple",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Talos",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Chainalysis",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Hidden Road",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Bridge",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Circle",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Elliptic",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Fordefi",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Alchemy",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "BVNK",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Blockdaemon",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Cobo",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Dfns",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Komainu",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Kraken Institutional",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Notabene",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Paxos",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "QuickNode",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "TRM Labs",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Institutional trading and settlement",
+    "company": "Zero Hash",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Fireblocks",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Security",
+    "company": "Copper",
+    "recommendation_answers": 8,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "BitGo",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Fordefi",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Cobo",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Dfns",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Turnkey",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Alchemy",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Coinbase",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Elliptic",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Utila",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Blockaid",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Blockdaemon",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Chainalysis",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Dynamic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Fidelity Digital Assets",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Gemini Custody",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Ripple",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Taurus",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Security",
+    "company": "Zodia Custody",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Bridge",
+    "recommendation_answers": 9,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "BVNK",
+    "recommendation_answers": 8,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Circle",
+    "recommendation_answers": 8,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Fireblocks",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Paxos",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Zero Hash",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Stripe",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Brale",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Turnkey",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Chainalysis",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Cobo",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Dynamic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Elliptic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "M0",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "MoonPay",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Notabene",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Privy",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Ripple",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Sumsub",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "TRM Labs",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Transak",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Stablecoin infrastructure",
+    "company": "Worldpay",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Securitize",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Tokeny",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Fireblocks",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Centrifuge",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Maple",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Ondo",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "BitGo",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Taurus",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Backed",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Polymesh",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Stellar",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Superstate",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Turnkey",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Blockdaemon",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Bridge",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Circle",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Coinbase",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "Copper",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "OpenEden",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Tokenization and real-world assets",
+    "company": "R3",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Fireblocks",
+    "recommendation_answers": 10,
+    "answer_denominator": 10,
+    "is_category_leader": true
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Turnkey",
+    "recommendation_answers": 7,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Ledger Enterprise",
+    "recommendation_answers": 6,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Dfns",
+    "recommendation_answers": 5,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Anchorage Digital",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "BitGo",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Privy",
+    "recommendation_answers": 4,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Cobo",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Fordefi",
+    "recommendation_answers": 3,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Circle",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Coinbase",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Copper",
+    "recommendation_answers": 2,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Blockdaemon",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Dynamic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Magic",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Paxos",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Taurus",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  },
+  {
+    "category": "Wallet infrastructure",
+    "company": "Utila",
+    "recommendation_answers": 1,
+    "answer_denominator": 10,
+    "is_category_leader": false
+  }
+]

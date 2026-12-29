@@ -1,0 +1,47 @@
+[
+  {
+    "page_type": "Learning center or educational article",
+    "unique_pages_first_occurrence_label": 34,
+    "unique_page_denominator": 83
+  },
+  {
+    "page_type": "Other",
+    "unique_pages_first_occurrence_label": 17,
+    "unique_page_denominator": 83
+  },
+  {
+    "page_type": "Regulatory or compliance page",
+    "unique_pages_first_occurrence_label": 10,
+    "unique_page_denominator": 83
+  },
+  {
+    "page_type": "Comparison page",
+    "unique_pages_first_occurrence_label": 6,
+    "unique_page_denominator": 83
+  },
+  {
+    "page_type": "Product page",
+    "unique_pages_first_occurrence_label": 4,
+    "unique_page_denominator": 83
+  },
+  {
+    "page_type": "Research report",
+    "unique_pages_first_occurrence_label": 4,
+    "unique_page_denominator": 83
+  },
+  {
+    "page_type": "Documentation",
+    "unique_pages_first_occurrence_label": 3,
+    "unique_page_denominator": 83
+  },
+  {
+    "page_type": "Pricing page",
+    "unique_pages_first_occurrence_label": 3,
+    "unique_page_denominator": 83
+  },
+  {
+    "page_type": "Homepage",
+    "unique_pages_first_occurrence_label": 2,
+    "unique_page_denominator": 83
+  }
+]

@@ -1,0 +1,248 @@
+[
+  {
+    "engine": "ChatGPT",
+    "company": "Fireblocks",
+    "first_choice_answers": 16,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Bridge",
+    "first_choice_answers": 6,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Chainalysis",
+    "first_choice_answers": 5,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Securitize",
+    "first_choice_answers": 3,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Alchemy",
+    "first_choice_answers": 2,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Circle",
+    "first_choice_answers": 2,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Anchorage Digital",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "BVNK",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "BitGo",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "BitPay",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Blockdaemon",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Cobo",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Coinbase",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "FalconX",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Ledger Enterprise",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Ondo",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "QuickNode",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Ripple",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Talos",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Taurus",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "ChatGPT",
+    "company": "Turnkey",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Fireblocks",
+    "first_choice_answers": 7,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Ledger Enterprise",
+    "first_choice_answers": 7,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Bridge",
+    "first_choice_answers": 6,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Blockdaemon",
+    "first_choice_answers": 3,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Chainalysis",
+    "first_choice_answers": 3,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Coinbase",
+    "first_choice_answers": 3,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Alchemy",
+    "first_choice_answers": 2,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Anchorage Digital",
+    "first_choice_answers": 2,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Circle",
+    "first_choice_answers": 2,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Cobo",
+    "first_choice_answers": 2,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Turnkey",
+    "first_choice_answers": 2,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Copper",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Dynamic",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Elliptic",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Ondo",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Paxos",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Ripple",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Securitize",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Stripe",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  },
+  {
+    "engine": "Gemini",
+    "company": "Sumsub",
+    "first_choice_answers": 1,
+    "all_answer_denominator": 50
+  }
+]

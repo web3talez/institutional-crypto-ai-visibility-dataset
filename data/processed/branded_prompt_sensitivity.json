@@ -1,0 +1,18 @@
+[
+  {
+    "scope": "all_eligible",
+    "company": "Fireblocks",
+    "eligible_answers": 90,
+    "recommendations": 70,
+    "first_choices": 23,
+    "recommendation_rate": 0.7777777777777778
+  },
+  {
+    "scope": "unbranded_eligible",
+    "company": "Fireblocks",
+    "eligible_answers": 84,
+    "recommendations": 64,
+    "first_choices": 17,
+    "recommendation_rate": 0.7619047619047619
+  }
+]

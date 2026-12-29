@@ -1,0 +1,24 @@
+[
+  {
+    "engine": "ChatGPT",
+    "matched_queries": 10,
+    "company_query_pair_denominator": 80,
+    "recommended_changed": 4,
+    "recommended_change_rate": 0.05,
+    "first_choice_changed": 2,
+    "first_choice_change_rate": 0.025,
+    "supported_by_visible_citation_changed": 8,
+    "supported_by_visible_citation_change_rate": 0.1
+  },
+  {
+    "engine": "Gemini",
+    "matched_queries": 8,
+    "company_query_pair_denominator": 64,
+    "recommended_changed": 3,
+    "recommended_change_rate": 0.046875,
+    "first_choice_changed": 4,
+    "first_choice_change_rate": 0.0625,
+    "supported_by_visible_citation_changed": 4,
+    "supported_by_visible_citation_change_rate": 0.0625
+  }
+]

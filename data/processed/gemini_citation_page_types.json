@@ -1,0 +1,65 @@
+[
+  {
+    "page_type": "Learning center or educational article",
+    "citation_occurrences": 91,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 35,
+    "share": 0.3991228070175439
+  },
+  {
+    "page_type": "Other",
+    "citation_occurrences": 53,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 27,
+    "share": 0.2324561403508772
+  },
+  {
+    "page_type": "Comparison page",
+    "citation_occurrences": 32,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 7,
+    "share": 0.14035087719298245
+  },
+  {
+    "page_type": "Regulatory or compliance page",
+    "citation_occurrences": 17,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 13,
+    "share": 0.07456140350877193
+  },
+  {
+    "page_type": "Product page",
+    "citation_occurrences": 12,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 5,
+    "share": 0.05263157894736842
+  },
+  {
+    "page_type": "Pricing page",
+    "citation_occurrences": 10,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 3,
+    "share": 0.043859649122807015
+  },
+  {
+    "page_type": "Documentation",
+    "citation_occurrences": 5,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 5,
+    "share": 0.021929824561403508
+  },
+  {
+    "page_type": "Research report",
+    "citation_occurrences": 5,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 4,
+    "share": 0.021929824561403508
+  },
+  {
+    "page_type": "Homepage",
+    "citation_occurrences": 3,
+    "citation_denominator": 228,
+    "distinct_base_urls_with_this_occurrence_label": 2,
+    "share": 0.013157894736842105
+  }
+]

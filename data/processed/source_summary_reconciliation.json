@@ -1,0 +1,3266 @@
+[
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "eligible_observations",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "mention_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "mention_rate",
+    "source_value": "0.4167",
+    "recomputed_value": 0.4166666666666667,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "recommendation_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "recommendation_rate",
+    "source_value": "0.4167",
+    "recomputed_value": 0.4166666666666667,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "first_choice_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "first_choice_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "citation_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "citation_rate",
+    "source_value": "0.3333",
+    "recomputed_value": 0.3333333333333333,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "owned_citation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "owned_citation_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "all_query_mentions",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "all_query_recommendations",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "commercial_eligible_denominator",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.375",
+    "recomputed_value": 0.375,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "eligible_observations",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "mention_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "mention_rate",
+    "source_value": "0.3333",
+    "recomputed_value": 0.3333333333333333,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "recommendation_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "recommendation_rate",
+    "source_value": "0.3333",
+    "recomputed_value": 0.3333333333333333,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "first_choice_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "first_choice_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "citation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "citation_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "owned_citation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "owned_citation_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "all_query_mentions",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "all_query_recommendations",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "commercial_eligible_denominator",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.25",
+    "recomputed_value": 0.25,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "eligible_observations",
+    "source_value": "24",
+    "recomputed_value": 24,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "mention_numerator",
+    "source_value": "9",
+    "recomputed_value": 9,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "mention_rate",
+    "source_value": "0.375",
+    "recomputed_value": 0.375,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "recommendation_numerator",
+    "source_value": "9",
+    "recomputed_value": 9,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "recommendation_rate",
+    "source_value": "0.375",
+    "recomputed_value": 0.375,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "first_choice_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "first_choice_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "citation_numerator",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "citation_rate",
+    "source_value": "0.25",
+    "recomputed_value": 0.25,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "owned_citation_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "owned_citation_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "all_query_mentions",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "all_query_recommendations",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "commercial_eligible_denominator",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.3125",
+    "recomputed_value": 0.3125,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "cross_engine_both_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "matched_query_denominator",
+    "source_value": "50",
+    "recomputed_value": 50,
+    "matches": true
+  },
+  {
+    "company": "Alchemy",
+    "engine": "Overall",
+    "field": "cross_engine_visibility_share",
+    "source_value": "0.1",
+    "recomputed_value": 0.1,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "eligible_observations",
+    "source_value": "35",
+    "recomputed_value": 35,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "mention_numerator",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "mention_rate",
+    "source_value": "0.4571",
+    "recomputed_value": 0.45714285714285713,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "recommendation_numerator",
+    "source_value": "15",
+    "recomputed_value": 15,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "recommendation_rate",
+    "source_value": "0.4286",
+    "recomputed_value": 0.42857142857142855,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "first_choice_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "first_choice_rate",
+    "source_value": "0.0286",
+    "recomputed_value": 0.02857142857142857,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "citation_numerator",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "citation_rate",
+    "source_value": "0.2286",
+    "recomputed_value": 0.22857142857142856,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "owned_citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "owned_citation_rate",
+    "source_value": "0.0286",
+    "recomputed_value": 0.02857142857142857,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "all_query_mentions",
+    "source_value": "17",
+    "recomputed_value": 17,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "all_query_recommendations",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "commercial_eligible_denominator",
+    "source_value": "20",
+    "recomputed_value": 20,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.5",
+    "recomputed_value": 0.5,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "eligible_observations",
+    "source_value": "35",
+    "recomputed_value": 35,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "mention_numerator",
+    "source_value": "18",
+    "recomputed_value": 18,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "mention_rate",
+    "source_value": "0.5143",
+    "recomputed_value": 0.5142857142857142,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "recommendation_numerator",
+    "source_value": "18",
+    "recomputed_value": 18,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "recommendation_rate",
+    "source_value": "0.5143",
+    "recomputed_value": 0.5142857142857142,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "first_choice_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "first_choice_rate",
+    "source_value": "0.0571",
+    "recomputed_value": 0.05714285714285714,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "citation_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "citation_rate",
+    "source_value": "0.1143",
+    "recomputed_value": 0.11428571428571428,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "owned_citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "owned_citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "all_query_mentions",
+    "source_value": "21",
+    "recomputed_value": 21,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "all_query_recommendations",
+    "source_value": "21",
+    "recomputed_value": 21,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "commercial_eligible_denominator",
+    "source_value": "20",
+    "recomputed_value": 20,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.5",
+    "recomputed_value": 0.5,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "eligible_observations",
+    "source_value": "70",
+    "recomputed_value": 70,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "mention_numerator",
+    "source_value": "34",
+    "recomputed_value": 34,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "mention_rate",
+    "source_value": "0.4857",
+    "recomputed_value": 0.4857142857142857,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "recommendation_numerator",
+    "source_value": "33",
+    "recomputed_value": 33,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "recommendation_rate",
+    "source_value": "0.4714",
+    "recomputed_value": 0.4714285714285714,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "first_choice_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "first_choice_rate",
+    "source_value": "0.0429",
+    "recomputed_value": 0.04285714285714286,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "citation_numerator",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "citation_rate",
+    "source_value": "0.1714",
+    "recomputed_value": 0.17142857142857143,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "owned_citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "owned_citation_rate",
+    "source_value": "0.0143",
+    "recomputed_value": 0.014285714285714285,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "all_query_mentions",
+    "source_value": "38",
+    "recomputed_value": 38,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "all_query_recommendations",
+    "source_value": "37",
+    "recomputed_value": 37,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "20",
+    "recomputed_value": 20,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "commercial_eligible_denominator",
+    "source_value": "40",
+    "recomputed_value": 40,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.5",
+    "recomputed_value": 0.5,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "cross_engine_both_numerator",
+    "source_value": "13",
+    "recomputed_value": 13,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "matched_query_denominator",
+    "source_value": "50",
+    "recomputed_value": 50,
+    "matches": true
+  },
+  {
+    "company": "Anchorage Digital",
+    "engine": "Overall",
+    "field": "cross_engine_visibility_share",
+    "source_value": "0.26",
+    "recomputed_value": 0.26,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "eligible_observations",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "mention_numerator",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "mention_rate",
+    "source_value": "0.5",
+    "recomputed_value": 0.5,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "recommendation_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "recommendation_rate",
+    "source_value": "0.4167",
+    "recomputed_value": 0.4166666666666667,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "first_choice_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "first_choice_rate",
+    "source_value": "0.4167",
+    "recomputed_value": 0.4166666666666667,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "citation_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "citation_rate",
+    "source_value": "0.3333",
+    "recomputed_value": 0.3333333333333333,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "owned_citation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "owned_citation_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "all_query_mentions",
+    "source_value": "9",
+    "recomputed_value": 9,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "all_query_recommendations",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "commercial_eligible_denominator",
+    "source_value": "7",
+    "recomputed_value": 7,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.2857",
+    "recomputed_value": 0.2857142857142857,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "eligible_observations",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "mention_numerator",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "mention_rate",
+    "source_value": "0.5",
+    "recomputed_value": 0.5,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "recommendation_numerator",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "recommendation_rate",
+    "source_value": "0.5",
+    "recomputed_value": 0.5,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "first_choice_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "first_choice_rate",
+    "source_value": "0.25",
+    "recomputed_value": 0.25,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "citation_rate",
+    "source_value": "0.0833",
+    "recomputed_value": 0.08333333333333333,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "owned_citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "owned_citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "all_query_mentions",
+    "source_value": "15",
+    "recomputed_value": 15,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "all_query_recommendations",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "commercial_eligible_denominator",
+    "source_value": "7",
+    "recomputed_value": 7,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.4286",
+    "recomputed_value": 0.42857142857142855,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "eligible_observations",
+    "source_value": "24",
+    "recomputed_value": 24,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "mention_numerator",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "mention_rate",
+    "source_value": "0.5",
+    "recomputed_value": 0.5,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "recommendation_numerator",
+    "source_value": "11",
+    "recomputed_value": 11,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "recommendation_rate",
+    "source_value": "0.4583",
+    "recomputed_value": 0.4583333333333333,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "first_choice_numerator",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "first_choice_rate",
+    "source_value": "0.3333",
+    "recomputed_value": 0.3333333333333333,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "citation_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "citation_rate",
+    "source_value": "0.2083",
+    "recomputed_value": 0.20833333333333334,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "owned_citation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "owned_citation_rate",
+    "source_value": "0.0833",
+    "recomputed_value": 0.08333333333333333,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "all_query_mentions",
+    "source_value": "24",
+    "recomputed_value": 24,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "all_query_recommendations",
+    "source_value": "20",
+    "recomputed_value": 20,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "commercial_eligible_denominator",
+    "source_value": "14",
+    "recomputed_value": 14,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.3571",
+    "recomputed_value": 0.35714285714285715,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "cross_engine_both_numerator",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "matched_query_denominator",
+    "source_value": "50",
+    "recomputed_value": 50,
+    "matches": true
+  },
+  {
+    "company": "Chainalysis",
+    "engine": "Overall",
+    "field": "cross_engine_visibility_share",
+    "source_value": "0.12",
+    "recomputed_value": 0.12,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "eligible_observations",
+    "source_value": "35",
+    "recomputed_value": 35,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "mention_numerator",
+    "source_value": "15",
+    "recomputed_value": 15,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "mention_rate",
+    "source_value": "0.4286",
+    "recomputed_value": 0.42857142857142855,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "recommendation_numerator",
+    "source_value": "15",
+    "recomputed_value": 15,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "recommendation_rate",
+    "source_value": "0.4286",
+    "recomputed_value": 0.42857142857142855,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "first_choice_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "first_choice_rate",
+    "source_value": "0.0571",
+    "recomputed_value": 0.05714285714285714,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "citation_numerator",
+    "source_value": "7",
+    "recomputed_value": 7,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "citation_rate",
+    "source_value": "0.2",
+    "recomputed_value": 0.2,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "owned_citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "owned_citation_rate",
+    "source_value": "0.0286",
+    "recomputed_value": 0.02857142857142857,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "all_query_mentions",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "all_query_recommendations",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "commercial_eligible_denominator",
+    "source_value": "21",
+    "recomputed_value": 21,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.4762",
+    "recomputed_value": 0.47619047619047616,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "eligible_observations",
+    "source_value": "35",
+    "recomputed_value": 35,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "mention_numerator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "mention_rate",
+    "source_value": "0.2857",
+    "recomputed_value": 0.2857142857142857,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "recommendation_numerator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "recommendation_rate",
+    "source_value": "0.2857",
+    "recomputed_value": 0.2857142857142857,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "first_choice_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "first_choice_rate",
+    "source_value": "0.0571",
+    "recomputed_value": 0.05714285714285714,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "citation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "citation_rate",
+    "source_value": "0.0571",
+    "recomputed_value": 0.05714285714285714,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "owned_citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "owned_citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "all_query_mentions",
+    "source_value": "11",
+    "recomputed_value": 11,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "all_query_recommendations",
+    "source_value": "11",
+    "recomputed_value": 11,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "commercial_eligible_denominator",
+    "source_value": "21",
+    "recomputed_value": 21,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.381",
+    "recomputed_value": 0.38095238095238093,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "eligible_observations",
+    "source_value": "70",
+    "recomputed_value": 70,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "mention_numerator",
+    "source_value": "25",
+    "recomputed_value": 25,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "mention_rate",
+    "source_value": "0.3571",
+    "recomputed_value": 0.35714285714285715,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "recommendation_numerator",
+    "source_value": "25",
+    "recomputed_value": 25,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "recommendation_rate",
+    "source_value": "0.3571",
+    "recomputed_value": 0.35714285714285715,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "first_choice_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "first_choice_rate",
+    "source_value": "0.0571",
+    "recomputed_value": 0.05714285714285714,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "citation_numerator",
+    "source_value": "9",
+    "recomputed_value": 9,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "citation_rate",
+    "source_value": "0.1286",
+    "recomputed_value": 0.12857142857142856,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "owned_citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "owned_citation_rate",
+    "source_value": "0.0143",
+    "recomputed_value": 0.014285714285714285,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "all_query_mentions",
+    "source_value": "27",
+    "recomputed_value": 27,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "all_query_recommendations",
+    "source_value": "27",
+    "recomputed_value": 27,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "18",
+    "recomputed_value": 18,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "commercial_eligible_denominator",
+    "source_value": "42",
+    "recomputed_value": 42,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.4286",
+    "recomputed_value": 0.42857142857142855,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "cross_engine_both_numerator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "matched_query_denominator",
+    "source_value": "50",
+    "recomputed_value": 50,
+    "matches": true
+  },
+  {
+    "company": "Circle",
+    "engine": "Overall",
+    "field": "cross_engine_visibility_share",
+    "source_value": "0.2",
+    "recomputed_value": 0.2,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "eligible_observations",
+    "source_value": "19",
+    "recomputed_value": 19,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "mention_numerator",
+    "source_value": "14",
+    "recomputed_value": 14,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "mention_rate",
+    "source_value": "0.7368",
+    "recomputed_value": 0.7368421052631579,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "recommendation_numerator",
+    "source_value": "13",
+    "recomputed_value": 13,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "recommendation_rate",
+    "source_value": "0.6842",
+    "recomputed_value": 0.6842105263157895,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "first_choice_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "first_choice_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "citation_numerator",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "citation_rate",
+    "source_value": "0.4211",
+    "recomputed_value": 0.42105263157894735,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "owned_citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "owned_citation_rate",
+    "source_value": "0.0526",
+    "recomputed_value": 0.05263157894736842,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "all_query_mentions",
+    "source_value": "15",
+    "recomputed_value": 15,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "all_query_recommendations",
+    "source_value": "14",
+    "recomputed_value": 14,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "9",
+    "recomputed_value": 9,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "commercial_eligible_denominator",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.75",
+    "recomputed_value": 0.75,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "eligible_observations",
+    "source_value": "19",
+    "recomputed_value": 19,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "mention_numerator",
+    "source_value": "14",
+    "recomputed_value": 14,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "mention_rate",
+    "source_value": "0.7368",
+    "recomputed_value": 0.7368421052631579,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "recommendation_numerator",
+    "source_value": "13",
+    "recomputed_value": 13,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "recommendation_rate",
+    "source_value": "0.6842",
+    "recomputed_value": 0.6842105263157895,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "first_choice_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "first_choice_rate",
+    "source_value": "0.0526",
+    "recomputed_value": 0.05263157894736842,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "citation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "citation_rate",
+    "source_value": "0.1053",
+    "recomputed_value": 0.10526315789473684,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "owned_citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "owned_citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "all_query_mentions",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "all_query_recommendations",
+    "source_value": "15",
+    "recomputed_value": 15,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "9",
+    "recomputed_value": 9,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "commercial_eligible_denominator",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.75",
+    "recomputed_value": 0.75,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "eligible_observations",
+    "source_value": "38",
+    "recomputed_value": 38,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "mention_numerator",
+    "source_value": "28",
+    "recomputed_value": 28,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "mention_rate",
+    "source_value": "0.7368",
+    "recomputed_value": 0.7368421052631579,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "recommendation_numerator",
+    "source_value": "26",
+    "recomputed_value": 26,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "recommendation_rate",
+    "source_value": "0.6842",
+    "recomputed_value": 0.6842105263157895,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "first_choice_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "first_choice_rate",
+    "source_value": "0.0263",
+    "recomputed_value": 0.02631578947368421,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "citation_numerator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "citation_rate",
+    "source_value": "0.2632",
+    "recomputed_value": 0.2631578947368421,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "owned_citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "owned_citation_rate",
+    "source_value": "0.0263",
+    "recomputed_value": 0.02631578947368421,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "all_query_mentions",
+    "source_value": "31",
+    "recomputed_value": 31,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "all_query_recommendations",
+    "source_value": "29",
+    "recomputed_value": 29,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "18",
+    "recomputed_value": 18,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "commercial_eligible_denominator",
+    "source_value": "24",
+    "recomputed_value": 24,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.75",
+    "recomputed_value": 0.75,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "cross_engine_both_numerator",
+    "source_value": "14",
+    "recomputed_value": 14,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "matched_query_denominator",
+    "source_value": "50",
+    "recomputed_value": 50,
+    "matches": true
+  },
+  {
+    "company": "Copper",
+    "engine": "Overall",
+    "field": "cross_engine_visibility_share",
+    "source_value": "0.28",
+    "recomputed_value": 0.28,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "eligible_observations",
+    "source_value": "45",
+    "recomputed_value": 45,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "mention_numerator",
+    "source_value": "37",
+    "recomputed_value": 37,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "mention_rate",
+    "source_value": "0.8222",
+    "recomputed_value": 0.8222222222222222,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "recommendation_numerator",
+    "source_value": "36",
+    "recomputed_value": 36,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "recommendation_rate",
+    "source_value": "0.8",
+    "recomputed_value": 0.8,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "first_choice_numerator",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "first_choice_rate",
+    "source_value": "0.3556",
+    "recomputed_value": 0.35555555555555557,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "citation_numerator",
+    "source_value": "27",
+    "recomputed_value": 27,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "citation_rate",
+    "source_value": "0.6",
+    "recomputed_value": 0.6,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "owned_citation_numerator",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "owned_citation_rate",
+    "source_value": "0.3556",
+    "recomputed_value": 0.35555555555555557,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "all_query_mentions",
+    "source_value": "37",
+    "recomputed_value": 37,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "all_query_recommendations",
+    "source_value": "36",
+    "recomputed_value": 36,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "23",
+    "recomputed_value": 23,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "commercial_eligible_denominator",
+    "source_value": "26",
+    "recomputed_value": 26,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.8846",
+    "recomputed_value": 0.8846153846153846,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "eligible_observations",
+    "source_value": "45",
+    "recomputed_value": 45,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "mention_numerator",
+    "source_value": "35",
+    "recomputed_value": 35,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "mention_rate",
+    "source_value": "0.7778",
+    "recomputed_value": 0.7777777777777778,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "recommendation_numerator",
+    "source_value": "34",
+    "recomputed_value": 34,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "recommendation_rate",
+    "source_value": "0.7556",
+    "recomputed_value": 0.7555555555555555,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "first_choice_numerator",
+    "source_value": "7",
+    "recomputed_value": 7,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "first_choice_rate",
+    "source_value": "0.1556",
+    "recomputed_value": 0.15555555555555556,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "citation_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "citation_rate",
+    "source_value": "0.1111",
+    "recomputed_value": 0.1111111111111111,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "owned_citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "owned_citation_rate",
+    "source_value": "0.0222",
+    "recomputed_value": 0.022222222222222223,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "all_query_mentions",
+    "source_value": "35",
+    "recomputed_value": 35,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "all_query_recommendations",
+    "source_value": "34",
+    "recomputed_value": 34,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "22",
+    "recomputed_value": 22,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "commercial_eligible_denominator",
+    "source_value": "26",
+    "recomputed_value": 26,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.8462",
+    "recomputed_value": 0.8461538461538461,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "eligible_observations",
+    "source_value": "90",
+    "recomputed_value": 90,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "mention_numerator",
+    "source_value": "72",
+    "recomputed_value": 72,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "mention_rate",
+    "source_value": "0.8",
+    "recomputed_value": 0.8,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "recommendation_numerator",
+    "source_value": "70",
+    "recomputed_value": 70,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "recommendation_rate",
+    "source_value": "0.7778",
+    "recomputed_value": 0.7777777777777778,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "first_choice_numerator",
+    "source_value": "23",
+    "recomputed_value": 23,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "first_choice_rate",
+    "source_value": "0.2556",
+    "recomputed_value": 0.25555555555555554,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "citation_numerator",
+    "source_value": "32",
+    "recomputed_value": 32,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "citation_rate",
+    "source_value": "0.3556",
+    "recomputed_value": 0.35555555555555557,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "owned_citation_numerator",
+    "source_value": "17",
+    "recomputed_value": 17,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "owned_citation_rate",
+    "source_value": "0.1889",
+    "recomputed_value": 0.18888888888888888,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "all_query_mentions",
+    "source_value": "72",
+    "recomputed_value": 72,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "all_query_recommendations",
+    "source_value": "70",
+    "recomputed_value": 70,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "45",
+    "recomputed_value": 45,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "commercial_eligible_denominator",
+    "source_value": "52",
+    "recomputed_value": 52,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.8654",
+    "recomputed_value": 0.8653846153846154,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "cross_engine_both_numerator",
+    "source_value": "34",
+    "recomputed_value": 34,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "matched_query_denominator",
+    "source_value": "50",
+    "recomputed_value": 50,
+    "matches": true
+  },
+  {
+    "company": "Fireblocks",
+    "engine": "Overall",
+    "field": "cross_engine_visibility_share",
+    "source_value": "0.68",
+    "recomputed_value": 0.68,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "eligible_observations",
+    "source_value": "17",
+    "recomputed_value": 17,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "mention_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "mention_rate",
+    "source_value": "0.0588",
+    "recomputed_value": 0.058823529411764705,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "recommendation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "recommendation_rate",
+    "source_value": "0.0588",
+    "recomputed_value": 0.058823529411764705,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "first_choice_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "first_choice_rate",
+    "source_value": "0.0588",
+    "recomputed_value": 0.058823529411764705,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "owned_citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "owned_citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "all_query_mentions",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "all_query_recommendations",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "commercial_eligible_denominator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.1",
+    "recomputed_value": 0.1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "eligible_observations",
+    "source_value": "17",
+    "recomputed_value": 17,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "mention_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "mention_rate",
+    "source_value": "0.1765",
+    "recomputed_value": 0.17647058823529413,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "recommendation_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "recommendation_rate",
+    "source_value": "0.1765",
+    "recomputed_value": 0.17647058823529413,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "first_choice_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "first_choice_rate",
+    "source_value": "0.0588",
+    "recomputed_value": 0.058823529411764705,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "citation_rate",
+    "source_value": "0.0588",
+    "recomputed_value": 0.058823529411764705,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "owned_citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "owned_citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "all_query_mentions",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "all_query_recommendations",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "commercial_eligible_denominator",
+    "source_value": "10",
+    "recomputed_value": 10,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.2",
+    "recomputed_value": 0.2,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "eligible_observations",
+    "source_value": "34",
+    "recomputed_value": 34,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "mention_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "mention_rate",
+    "source_value": "0.1176",
+    "recomputed_value": 0.11764705882352941,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "recommendation_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "recommendation_rate",
+    "source_value": "0.1176",
+    "recomputed_value": 0.11764705882352941,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "first_choice_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "first_choice_rate",
+    "source_value": "0.0588",
+    "recomputed_value": 0.058823529411764705,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "citation_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "citation_rate",
+    "source_value": "0.0294",
+    "recomputed_value": 0.029411764705882353,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "owned_citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "owned_citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "all_query_mentions",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "all_query_recommendations",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "commercial_eligible_denominator",
+    "source_value": "20",
+    "recomputed_value": 20,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.15",
+    "recomputed_value": 0.15,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "cross_engine_both_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "matched_query_denominator",
+    "source_value": "50",
+    "recomputed_value": 50,
+    "matches": true
+  },
+  {
+    "company": "Ondo",
+    "engine": "Overall",
+    "field": "cross_engine_visibility_share",
+    "source_value": "0.02",
+    "recomputed_value": 0.02,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "eligible_observations",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "mention_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "mention_rate",
+    "source_value": "0.4167",
+    "recomputed_value": 0.4166666666666667,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "recommendation_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "recommendation_rate",
+    "source_value": "0.4167",
+    "recomputed_value": 0.4166666666666667,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "first_choice_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "first_choice_rate",
+    "source_value": "0.0833",
+    "recomputed_value": 0.08333333333333333,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "citation_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "citation_rate",
+    "source_value": "0.3333",
+    "recomputed_value": 0.3333333333333333,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "owned_citation_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "owned_citation_rate",
+    "source_value": "0.25",
+    "recomputed_value": 0.25,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "all_query_mentions",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "all_query_recommendations",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "commercial_eligible_denominator",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "ChatGPT",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.375",
+    "recomputed_value": 0.375,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "eligible_observations",
+    "source_value": "12",
+    "recomputed_value": 12,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "mention_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "mention_rate",
+    "source_value": "0.3333",
+    "recomputed_value": 0.3333333333333333,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "recommendation_numerator",
+    "source_value": "4",
+    "recomputed_value": 4,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "recommendation_rate",
+    "source_value": "0.3333",
+    "recomputed_value": 0.3333333333333333,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "first_choice_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "first_choice_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "citation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "citation_rate",
+    "source_value": "0.1667",
+    "recomputed_value": 0.16666666666666666,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "owned_citation_numerator",
+    "source_value": "0",
+    "recomputed_value": 0,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "owned_citation_rate",
+    "source_value": "0.0",
+    "recomputed_value": 0.0,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "all_query_mentions",
+    "source_value": "7",
+    "recomputed_value": 7,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "all_query_recommendations",
+    "source_value": "7",
+    "recomputed_value": 7,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "2",
+    "recomputed_value": 2,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "commercial_eligible_denominator",
+    "source_value": "8",
+    "recomputed_value": 8,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Gemini",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.25",
+    "recomputed_value": 0.25,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "eligible_observations",
+    "source_value": "24",
+    "recomputed_value": 24,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "mention_numerator",
+    "source_value": "9",
+    "recomputed_value": 9,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "mention_rate",
+    "source_value": "0.375",
+    "recomputed_value": 0.375,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "recommendation_numerator",
+    "source_value": "9",
+    "recomputed_value": 9,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "recommendation_rate",
+    "source_value": "0.375",
+    "recomputed_value": 0.375,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "first_choice_numerator",
+    "source_value": "1",
+    "recomputed_value": 1,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "first_choice_rate",
+    "source_value": "0.0417",
+    "recomputed_value": 0.041666666666666664,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "citation_numerator",
+    "source_value": "6",
+    "recomputed_value": 6,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "citation_rate",
+    "source_value": "0.25",
+    "recomputed_value": 0.25,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "owned_citation_numerator",
+    "source_value": "3",
+    "recomputed_value": 3,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "owned_citation_rate",
+    "source_value": "0.125",
+    "recomputed_value": 0.125,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "all_query_mentions",
+    "source_value": "13",
+    "recomputed_value": 13,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "all_query_recommendations",
+    "source_value": "13",
+    "recomputed_value": 13,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "commercial_recommendation_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "commercial_eligible_denominator",
+    "source_value": "16",
+    "recomputed_value": 16,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "commercial_recommendation_rate",
+    "source_value": "0.3125",
+    "recomputed_value": 0.3125,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "cross_engine_both_numerator",
+    "source_value": "5",
+    "recomputed_value": 5,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "matched_query_denominator",
+    "source_value": "50",
+    "recomputed_value": 50,
+    "matches": true
+  },
+  {
+    "company": "QuickNode",
+    "engine": "Overall",
+    "field": "cross_engine_visibility_share",
+    "source_value": "0.1",
+    "recomputed_value": 0.1,
+    "matches": true
+  }
+]

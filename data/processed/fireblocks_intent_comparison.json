@@ -1,0 +1,26 @@
+[
+  {
+    "scope": "commercial",
+    "company": "Fireblocks",
+    "answer_denominator": 56,
+    "recommendations": 45,
+    "first_choices": 16,
+    "recommendation_rate": 0.8035714285714286
+  },
+  {
+    "scope": "discovery",
+    "company": "Fireblocks",
+    "answer_denominator": 44,
+    "recommendations": 25,
+    "first_choices": 7,
+    "recommendation_rate": 0.5681818181818182
+  },
+  {
+    "scope": "commercial_unbranded",
+    "company": "Fireblocks",
+    "answer_denominator": 50,
+    "recommendations": 39,
+    "first_choices": 10,
+    "recommendation_rate": 0.78
+  }
+]

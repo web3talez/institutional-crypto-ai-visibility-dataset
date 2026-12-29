@@ -1,0 +1,42 @@
+engine,company,first_choice_answers,all_answer_denominator
+ChatGPT,Fireblocks,16,50
+ChatGPT,Bridge,6,50
+ChatGPT,Chainalysis,5,50
+ChatGPT,Securitize,3,50
+ChatGPT,Alchemy,2,50
+ChatGPT,Circle,2,50
+ChatGPT,Anchorage Digital,1,50
+ChatGPT,BVNK,1,50
+ChatGPT,BitGo,1,50
+ChatGPT,BitPay,1,50
+ChatGPT,Blockdaemon,1,50
+ChatGPT,Cobo,1,50
+ChatGPT,Coinbase,1,50
+ChatGPT,FalconX,1,50
+ChatGPT,Ledger Enterprise,1,50
+ChatGPT,Ondo,1,50
+ChatGPT,QuickNode,1,50
+ChatGPT,Ripple,1,50
+ChatGPT,Talos,1,50
+ChatGPT,Taurus,1,50
+ChatGPT,Turnkey,1,50
+Gemini,Fireblocks,7,50
+Gemini,Ledger Enterprise,7,50
+Gemini,Bridge,6,50
+Gemini,Blockdaemon,3,50
+Gemini,Chainalysis,3,50
+Gemini,Coinbase,3,50
+Gemini,Alchemy,2,50
+Gemini,Anchorage Digital,2,50
+Gemini,Circle,2,50
+Gemini,Cobo,2,50
+Gemini,Turnkey,2,50
+Gemini,Copper,1,50
+Gemini,Dynamic,1,50
+Gemini,Elliptic,1,50
+Gemini,Ondo,1,50
+Gemini,Paxos,1,50
+Gemini,Ripple,1,50
+Gemini,Securitize,1,50
+Gemini,Stripe,1,50
+Gemini,Sumsub,1,50

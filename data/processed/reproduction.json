@@ -1,0 +1,20 @@
+{
+  "frozen_queries": 50,
+  "categories": 10,
+  "raw_attempts": 152,
+  "failed_or_incomplete": 34,
+  "complete_attempts": 118,
+  "primary_answers": 100,
+  "complete_repeats": 18,
+  "primary_company_rows": 1307,
+  "primary_citation_records": 535,
+  "primary_exact_gemini_citations": 228,
+  "primary_gemini_answers_with_exact_urls": 32,
+  "distinct_exact_base_urls": 83,
+  "owned_association_citation_records": 26,
+  "owned_association_distinct_base_urls": 10,
+  "chatgpt_first_choice_answers": 49,
+  "gemini_first_choice_answers": 48,
+  "summary_compared_cells": 408,
+  "summary_mismatches": 0
+}

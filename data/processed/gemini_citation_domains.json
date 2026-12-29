@@ -1,0 +1,410 @@
+[
+  {
+    "domain": "openfort.io",
+    "citation_occurrences": 18,
+    "distinct_base_urls": 3,
+    "distinct_answers": 3
+  },
+  {
+    "domain": "agioratings.io",
+    "citation_occurrences": 11,
+    "distinct_base_urls": 1,
+    "distinct_answers": 2
+  },
+  {
+    "domain": "alchemy.com",
+    "citation_occurrences": 11,
+    "distinct_base_urls": 5,
+    "distinct_answers": 5
+  },
+  {
+    "domain": "cobo.com",
+    "citation_occurrences": 9,
+    "distinct_base_urls": 3,
+    "distinct_answers": 4
+  },
+  {
+    "domain": "eco.com",
+    "citation_occurrences": 9,
+    "distinct_base_urls": 2,
+    "distinct_answers": 2
+  },
+  {
+    "domain": "goodfirms.co",
+    "citation_occurrences": 9,
+    "distinct_base_urls": 2,
+    "distinct_answers": 3
+  },
+  {
+    "domain": "crossmint.com",
+    "citation_occurrences": 8,
+    "distinct_base_urls": 2,
+    "distinct_answers": 2
+  },
+  {
+    "domain": "bitbond.com",
+    "citation_occurrences": 7,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "chain.link",
+    "citation_occurrences": 7,
+    "distinct_base_urls": 2,
+    "distinct_answers": 2
+  },
+  {
+    "domain": "g2.com",
+    "citation_occurrences": 7,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "onchainden.com",
+    "citation_occurrences": 7,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "dwellir.com",
+    "citation_occurrences": 6,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "dysnix.com",
+    "citation_occurrences": 6,
+    "distinct_base_urls": 2,
+    "distinct_answers": 2
+  },
+  {
+    "domain": "beincrypto.com",
+    "citation_occurrences": 5,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "bvnk.com",
+    "citation_occurrences": 5,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "milkroad.com",
+    "citation_occurrences": 5,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "stripe.com",
+    "citation_occurrences": 5,
+    "distinct_base_urls": 2,
+    "distinct_answers": 2
+  },
+  {
+    "domain": "triple-a.io",
+    "citation_occurrences": 5,
+    "distinct_base_urls": 2,
+    "distinct_answers": 2
+  },
+  {
+    "domain": "analyticsinsight.net",
+    "citation_occurrences": 4,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "meshpay.com",
+    "citation_occurrences": 4,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "ventionteams.com",
+    "citation_occurrences": 4,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "brolabel.io",
+    "citation_occurrences": 3,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "crypto-finance.com",
+    "citation_occurrences": 3,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "fuze.finance",
+    "citation_occurrences": 3,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "liquidmercury.com",
+    "citation_occurrences": 3,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "moderntreasury.com",
+    "citation_occurrences": 3,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "passimpay.io",
+    "citation_occurrences": 3,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "ripple.com",
+    "citation_occurrences": 3,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "trmlabs.com",
+    "citation_occurrences": 3,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "bitcoinfoundation.org",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "clear.bank",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "coingape.com",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "coinme.com",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "elliptic.co",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "finestel.com",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "fireblocks.com",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "getblock.io",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "getivy.io",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "goldsky.com",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "ideasoft.io",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "sumsub.com",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "thesignal.directory",
+    "citation_occurrences": 2,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "alphagrowth.io",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "aminagroup.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "aurpay.net",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "beycanpress.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "blockchain.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "blockdaemon.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "blocsys.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "coinstats.app",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "collectnexchange.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "cryptoapis.io",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "dag.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "defiprime.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "dojah.io",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "fdic.gov",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "fluidrwa.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "hedera.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "kucoin.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "marketbeat.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "medium.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "opendue.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "reddit.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "safeheron.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "scorechain.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "sphinxhq.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "uqudo.com",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  },
+  {
+    "domain": "yellowcard.io",
+    "citation_occurrences": 1,
+    "distinct_base_urls": 1,
+    "distinct_answers": 1
+  }
+]

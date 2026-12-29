@@ -1,0 +1,26 @@
+[
+  {
+    "company": "Anchorage Digital",
+    "answer_denominator": 8,
+    "recommendations": 8,
+    "first_choices": 3
+  },
+  {
+    "company": "Fireblocks",
+    "answer_denominator": 8,
+    "recommendations": 7,
+    "first_choices": 0
+  },
+  {
+    "company": "BitGo",
+    "answer_denominator": 8,
+    "recommendations": 7,
+    "first_choices": 1
+  },
+  {
+    "company": "Copper",
+    "answer_denominator": 8,
+    "recommendations": 6,
+    "first_choices": 0
+  }
+]

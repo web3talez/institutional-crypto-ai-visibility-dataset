@@ -1,0 +1,3 @@
+engine,matched_queries,company_query_pair_denominator,recommended_changed,recommended_change_rate,first_choice_changed,first_choice_change_rate,supported_by_visible_citation_changed,supported_by_visible_citation_change_rate
+ChatGPT,10,80,4,0.05,2,0.025,8,0.1
+Gemini,8,64,3,0.046875,4,0.0625,4,0.0625
