@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite Web3talez and the original research when using this dataset."
+title: "Institutional Crypto AI Visibility Dataset"
+authors:
+  - name: "Web3talez"
+    website: "https://web3talez.com"
+version: 1.0.0
+date-released: 2026-12-29
+url: "https://github.com/web3talez/institutional-crypto-ai-visibility-dataset"
+repository-code: "https://github.com/web3talez/institutional-crypto-ai-visibility-dataset"
+license: CC-BY-4.0
+abstract: "Historical ChatGPT and Gemini observations for 50 institutional crypto questions, with original attempts, recommendations, citation records, eligibility assessments and supporting website-review evidence."
+keywords:
+  - institutional crypto
+  - AI visibility
+  - research data
+  - citations
+  - ChatGPT
+  - Gemini
