@@ -1,0 +1,229 @@
+company,engine,tested_company,eligibility_scope,all_tested_observations,all_query_mentions,all_query_recommendations,eligible_observations,mention_numerator,mention_rate,recommendation_numerator,recommendation_rate,first_choice_numerator,first_choice_rate,citation_numerator,citation_rate,owned_citation_numerator,owned_citation_rate,cross_engine_both_numerator,matched_query_denominator,cross_engine_visibility_share,category_coverage,commercial_recommendation_numerator,commercial_eligible_denominator,commercial_recommendation_rate,repeat_matched_queries,recommendation_consistency_rate,rank_consistency_numerator,rank_consistency_denominator,rank_consistency_rate
+Alchemy,ChatGPT,True,confirmed product categories,50,6,6,12,5,0.4167,5,0.4167,2,0.1667,4,0.3333,2,0.1667,,,,1,3,8,0.375,10,1.0,1,1,1.0
+Alchemy,Gemini,True,confirmed product categories,50,10,10,12,4,0.3333,4,0.3333,2,0.1667,2,0.1667,2,0.1667,,,,1,2,8,0.25,8,1.0,0,0,
+Alchemy,Overall,True,confirmed product categories,100,16,16,24,9,0.375,9,0.375,4,0.1667,6,0.25,4,0.1667,5,50,0.1,1,5,16,0.3125,,,,,
+Anchorage Digital,ChatGPT,True,confirmed product categories,50,17,16,35,16,0.4571,15,0.4286,1,0.0286,8,0.2286,1,0.0286,,,,6,10,20,0.5,10,1.0,3,3,1.0
+Anchorage Digital,Gemini,True,confirmed product categories,50,21,21,35,18,0.5143,18,0.5143,2,0.0571,4,0.1143,0,0.0,,,,7,10,20,0.5,8,1.0,3,3,1.0
+Anchorage Digital,Overall,True,confirmed product categories,100,38,37,70,34,0.4857,33,0.4714,3,0.0429,12,0.1714,1,0.0143,13,50,0.26,7,20,40,0.5,,,,,
+Ankr,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Ankr,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Ankr,Overall,False,not mapped; all-query metrics only,100,4,4,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+BVNK,ChatGPT,False,not mapped; all-query metrics only,50,12,12,,,,,,,,,,,,,,,,,,,10,1.0,1,2,0.5
+BVNK,Gemini,False,not mapped; all-query metrics only,50,13,13,,,,,,,,,,,,,,,,,,,8,1.0,0,2,0.0
+BVNK,Overall,False,not mapped; all-query metrics only,100,25,25,,,,,,,,,,,,12,50,0.24,,,,,,,,,
+Backed,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Backed,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Backed,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+BitGo,ChatGPT,False,not mapped; all-query metrics only,50,23,22,,,,,,,,,,,,,,,,,,,10,1.0,2,3,0.6667
+BitGo,Gemini,False,not mapped; all-query metrics only,50,18,16,,,,,,,,,,,,,,,,,,,8,0.875,1,2,0.5
+BitGo,Overall,False,not mapped; all-query metrics only,100,41,38,,,,,,,,,,,,16,50,0.32,,,,,,,,,
+BitPay,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+BitPay,Gemini,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+BitPay,Overall,False,not mapped; all-query metrics only,100,4,4,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Blockaid,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Blockaid,Gemini,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Blockaid,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Blockdaemon,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Blockdaemon,Gemini,False,not mapped; all-query metrics only,50,7,7,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Blockdaemon,Overall,False,not mapped; all-query metrics only,100,9,9,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Brale,ChatGPT,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Brale,Gemini,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,8,1.0,0,1,0.0
+Brale,Overall,False,not mapped; all-query metrics only,100,8,8,,,,,,,,,,,,2,50,0.04,,,,,,,,,
+Bridge,ChatGPT,False,not mapped; all-query metrics only,50,14,14,,,,,,,,,,,,,,,,,,,10,0.9,2,2,1.0
+Bridge,Gemini,False,not mapped; all-query metrics only,50,18,16,,,,,,,,,,,,,,,,,,,8,0.875,0,2,0.0
+Bridge,Overall,False,not mapped; all-query metrics only,100,32,30,,,,,,,,,,,,12,50,0.24,,,,,,,,,
+Centrifuge,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Centrifuge,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,1,0.0
+Centrifuge,Overall,False,not mapped; all-query metrics only,100,4,4,,,,,,,,,,,,2,50,0.04,,,,,,,,,
+CertiK,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+CertiK,Gemini,False,not mapped; all-query metrics only,50,1,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+CertiK,Overall,False,not mapped; all-query metrics only,100,1,0,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Chainalysis,ChatGPT,True,confirmed product categories,50,9,8,12,6,0.5,5,0.4167,5,0.4167,4,0.3333,2,0.1667,,,,1,2,7,0.2857,10,0.9,1,1,1.0
+Chainalysis,Gemini,True,confirmed product categories,50,15,12,12,6,0.5,6,0.5,3,0.25,1,0.0833,0,0.0,,,,2,3,7,0.4286,8,0.75,0,1,0.0
+Chainalysis,Overall,True,confirmed product categories,100,24,20,24,12,0.5,11,0.4583,8,0.3333,5,0.2083,2,0.0833,6,50,0.12,2,5,14,0.3571,,,,,
+Chainstack,ChatGPT,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Chainstack,Gemini,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Chainstack,Overall,False,not mapped; all-query metrics only,100,6,6,,,,,,,,,,,,3,50,0.06,,,,,,,,,
+Circle,ChatGPT,True,confirmed product categories,50,16,16,35,15,0.4286,15,0.4286,2,0.0571,7,0.2,1,0.0286,,,,6,10,21,0.4762,10,0.8,2,2,1.0
+Circle,Gemini,True,confirmed product categories,50,11,11,35,10,0.2857,10,0.2857,2,0.0571,2,0.0571,0,0.0,,,,6,8,21,0.381,8,1.0,0,2,0.0
+Circle,Overall,True,confirmed product categories,100,27,27,70,25,0.3571,25,0.3571,4,0.0571,9,0.1286,1,0.0143,10,50,0.2,6,18,42,0.4286,,,,,
+Cobo,ChatGPT,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,10,1.0,1,2,0.5
+Cobo,Gemini,False,not mapped; all-query metrics only,50,10,9,,,,,,,,,,,,,,,,,,,8,0.875,2,2,1.0
+Cobo,Overall,False,not mapped; all-query metrics only,100,14,13,,,,,,,,,,,,2,50,0.04,,,,,,,,,
+CoinGate,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+CoinGate,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+CoinGate,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Coinbase,ChatGPT,False,not mapped; all-query metrics only,50,10,8,,,,,,,,,,,,,,,,,,,10,0.9,1,2,0.5
+Coinbase,Gemini,False,not mapped; all-query metrics only,50,19,17,,,,,,,,,,,,,,,,,,,8,0.75,1,1,1.0
+Coinbase,Overall,False,not mapped; all-query metrics only,100,29,25,,,,,,,,,,,,9,50,0.18,,,,,,,,,
+Copper,ChatGPT,True,confirmed product categories,50,15,14,19,14,0.7368,13,0.6842,0,0.0,8,0.4211,1,0.0526,,,,4,9,12,0.75,10,1.0,3,3,1.0
+Copper,Gemini,True,confirmed product categories,50,16,15,19,14,0.7368,13,0.6842,1,0.0526,2,0.1053,0,0.0,,,,4,9,12,0.75,8,0.875,1,1,1.0
+Copper,Overall,True,confirmed product categories,100,31,29,38,28,0.7368,26,0.6842,1,0.0263,10,0.2632,1,0.0263,14,50,0.28,4,18,24,0.75,,,,,
+Crystal Blockchain,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Crystal Blockchain,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Crystal Blockchain,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Dfns,ChatGPT,False,not mapped; all-query metrics only,50,6,6,,,,,,,,,,,,,,,,,,,10,0.8,0,0,
+Dfns,Gemini,False,not mapped; all-query metrics only,50,5,5,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Dfns,Overall,False,not mapped; all-query metrics only,100,11,11,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Dynamic,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Dynamic,Gemini,False,not mapped; all-query metrics only,50,5,5,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Dynamic,Overall,False,not mapped; all-query metrics only,100,5,5,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Elliptic,ChatGPT,False,not mapped; all-query metrics only,50,7,7,,,,,,,,,,,,,,,,,,,10,1.0,1,2,0.5
+Elliptic,Gemini,False,not mapped; all-query metrics only,50,14,11,,,,,,,,,,,,,,,,,,,8,0.75,0,1,0.0
+Elliptic,Overall,False,not mapped; all-query metrics only,100,21,18,,,,,,,,,,,,6,50,0.12,,,,,,,,,
+FalconX,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+FalconX,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+FalconX,Overall,False,not mapped; all-query metrics only,100,4,4,,,,,,,,,,,,2,50,0.04,,,,,,,,,
+Fidelity Digital Assets,ChatGPT,False,not mapped; all-query metrics only,50,5,4,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Fidelity Digital Assets,Gemini,False,not mapped; all-query metrics only,50,6,5,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Fidelity Digital Assets,Overall,False,not mapped; all-query metrics only,100,11,9,,,,,,,,,,,,4,50,0.08,,,,,,,,,
+Fireblocks,ChatGPT,True,confirmed product categories,50,37,36,45,37,0.8222,36,0.8,16,0.3556,27,0.6,16,0.3556,,,,9,23,26,0.8846,10,0.9,3,6,0.5
+Fireblocks,Gemini,True,confirmed product categories,50,35,34,45,35,0.7778,34,0.7556,7,0.1556,5,0.1111,1,0.0222,,,,9,22,26,0.8462,8,1.0,5,5,1.0
+Fireblocks,Overall,True,confirmed product categories,100,72,70,90,72,0.8,70,0.7778,23,0.2556,32,0.3556,17,0.1889,34,50,0.68,9,45,52,0.8654,,,,,
+Fireblocks Trust Company,ChatGPT,False,not mapped; all-query metrics only,50,1,0,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Fireblocks Trust Company,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+Fireblocks Trust Company,Overall,False,not mapped; all-query metrics only,100,2,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Fordefi,ChatGPT,False,not mapped; all-query metrics only,50,7,7,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Fordefi,Gemini,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+Fordefi,Overall,False,not mapped; all-query metrics only,100,11,11,,,,,,,,,,,,3,50,0.06,,,,,,,,,
+Gemini Custody,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Gemini Custody,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Gemini Custody,Overall,False,not mapped; all-query metrics only,100,3,3,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+GetBlock,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+GetBlock,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+GetBlock,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Helius,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Helius,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Helius,Overall,False,not mapped; all-query metrics only,100,3,3,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Hex Trust,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Hex Trust,Gemini,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Hex Trust,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Hidden Road,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Hidden Road,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Hidden Road,Overall,False,not mapped; all-query metrics only,100,3,3,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Infura,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Infura,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Infura,Overall,False,not mapped; all-query metrics only,100,4,4,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Komainu,ChatGPT,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Komainu,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+Komainu,Overall,False,not mapped; all-query metrics only,100,5,5,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Kraken Institutional,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Kraken Institutional,Gemini,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Kraken Institutional,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Ledger Enterprise,ChatGPT,False,not mapped; all-query metrics only,50,10,7,,,,,,,,,,,,,,,,,,,10,0.8,0,0,
+Ledger Enterprise,Gemini,False,not mapped; all-query metrics only,50,18,15,,,,,,,,,,,,,,,,,,,8,0.875,0,1,0.0
+Ledger Enterprise,Overall,False,not mapped; all-query metrics only,100,28,22,,,,,,,,,,,,9,50,0.18,,,,,,,,,
+M0,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+M0,Gemini,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+M0,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Magic,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Magic,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+Magic,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Maple,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Maple,Gemini,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Maple,Overall,False,not mapped; all-query metrics only,100,4,4,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Merkle Science,ChatGPT,False,not mapped; all-query metrics only,50,5,5,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Merkle Science,Gemini,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Merkle Science,Overall,False,not mapped; all-query metrics only,100,9,9,,,,,,,,,,,,4,50,0.08,,,,,,,,,
+MoonPay,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+MoonPay,Gemini,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+MoonPay,Overall,False,not mapped; all-query metrics only,100,4,4,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Moralis,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Moralis,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Moralis,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Notabene,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Notabene,Gemini,False,not mapped; all-query metrics only,50,7,6,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Notabene,Overall,False,not mapped; all-query metrics only,100,9,8,,,,,,,,,,,,2,50,0.04,,,,,,,,,
+Ondo,ChatGPT,True,confirmed product categories,50,1,1,17,1,0.0588,1,0.0588,1,0.0588,0,0.0,0,0.0,,,,1,1,10,0.1,10,1.0,1,1,1.0
+Ondo,Gemini,True,confirmed product categories,50,3,3,17,3,0.1765,3,0.1765,1,0.0588,1,0.0588,0,0.0,,,,1,2,10,0.2,8,1.0,1,1,1.0
+Ondo,Overall,True,confirmed product categories,100,4,4,34,4,0.1176,4,0.1176,2,0.0588,1,0.0294,0,0.0,1,50,0.02,1,3,20,0.15,,,,,
+OpenEden,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+OpenEden,Gemini,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+OpenEden,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+OpenZeppelin,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+OpenZeppelin,Gemini,False,not mapped; all-query metrics only,50,1,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+OpenZeppelin,Overall,False,not mapped; all-query metrics only,100,1,0,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Paxos,ChatGPT,False,not mapped; all-query metrics only,50,8,7,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Paxos,Gemini,False,not mapped; all-query metrics only,50,7,7,,,,,,,,,,,,,,,,,,,8,1.0,0,1,0.0
+Paxos,Overall,False,not mapped; all-query metrics only,100,15,14,,,,,,,,,,,,5,50,0.1,,,,,,,,,
+Polymesh,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Polymesh,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Polymesh,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Privy,ChatGPT,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Privy,Gemini,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,8,1.0,0,1,0.0
+Privy,Overall,False,not mapped; all-query metrics only,100,7,7,,,,,,,,,,,,3,50,0.06,,,,,,,,,
+QuickNode,ChatGPT,True,confirmed product categories,50,6,6,12,5,0.4167,5,0.4167,1,0.0833,4,0.3333,3,0.25,,,,1,3,8,0.375,10,1.0,1,1,1.0
+QuickNode,Gemini,True,confirmed product categories,50,7,7,12,4,0.3333,4,0.3333,0,0.0,2,0.1667,0,0.0,,,,1,2,8,0.25,8,1.0,0,0,
+QuickNode,Overall,True,confirmed product categories,100,13,13,24,9,0.375,9,0.375,1,0.0417,6,0.25,3,0.125,5,50,0.1,1,5,16,0.3125,,,,,
+R3,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+R3,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+R3,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Ramp,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Ramp,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Ramp,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Ripple,ChatGPT,False,not mapped; all-query metrics only,50,9,9,,,,,,,,,,,,,,,,,,,10,0.8,0,0,
+Ripple,Gemini,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+Ripple,Overall,False,not mapped; all-query metrics only,100,13,13,,,,,,,,,,,,3,50,0.06,,,,,,,,,
+Scorechain,ChatGPT,False,not mapped; all-query metrics only,50,5,5,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Scorechain,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Scorechain,Overall,False,not mapped; all-query metrics only,100,7,7,,,,,,,,,,,,2,50,0.04,,,,,,,,,
+Securitize,ChatGPT,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Securitize,Gemini,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Securitize,Overall,False,not mapped; all-query metrics only,100,7,7,,,,,,,,,,,,3,50,0.06,,,,,,,,,
+Sequence,ChatGPT,False,not mapped; all-query metrics only,50,1,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Sequence,Gemini,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Sequence,Overall,False,not mapped; all-query metrics only,100,1,0,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Solidus Labs,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Solidus Labs,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Solidus Labs,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Stellar,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Stellar,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+Stellar,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Stripe,ChatGPT,False,not mapped; all-query metrics only,50,7,7,,,,,,,,,,,,,,,,,,,10,0.9,0,1,0.0
+Stripe,Gemini,False,not mapped; all-query metrics only,50,11,10,,,,,,,,,,,,,,,,,,,8,0.875,0,2,0.0
+Stripe,Overall,False,not mapped; all-query metrics only,100,18,17,,,,,,,,,,,,6,50,0.12,,,,,,,,,
+Sumsub,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Sumsub,Gemini,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+Sumsub,Overall,False,not mapped; all-query metrics only,100,5,5,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Superstate,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Superstate,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,0.875,0,0,
+Superstate,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Sygnum,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Sygnum,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Sygnum,Overall,False,not mapped; all-query metrics only,100,2,2,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+TRM Labs,ChatGPT,False,not mapped; all-query metrics only,50,7,7,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+TRM Labs,Gemini,False,not mapped; all-query metrics only,50,10,7,,,,,,,,,,,,,,,,,,,8,0.75,1,1,1.0
+TRM Labs,Overall,False,not mapped; all-query metrics only,100,17,14,,,,,,,,,,,,6,50,0.12,,,,,,,,,
+Talos,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Talos,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Talos,Overall,False,not mapped; all-query metrics only,100,4,4,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Taurus,ChatGPT,False,not mapped; all-query metrics only,50,7,7,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Taurus,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Taurus,Overall,False,not mapped; all-query metrics only,100,9,9,,,,,,,,,,,,2,50,0.04,,,,,,,,,
+Tether,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Tether,Gemini,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,8,0.875,0,1,0.0
+Tether,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Tokeny,ChatGPT,False,not mapped; all-query metrics only,50,4,4,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Tokeny,Gemini,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Tokeny,Overall,False,not mapped; all-query metrics only,100,6,6,,,,,,,,,,,,2,50,0.04,,,,,,,,,
+Trail of Bits,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Trail of Bits,Gemini,False,not mapped; all-query metrics only,50,1,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Trail of Bits,Overall,False,not mapped; all-query metrics only,100,1,0,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Transak,ChatGPT,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Transak,Gemini,False,not mapped; all-query metrics only,50,2,1,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Transak,Overall,False,not mapped; all-query metrics only,100,2,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Turnkey,ChatGPT,False,not mapped; all-query metrics only,50,6,6,,,,,,,,,,,,,,,,,,,10,1.0,0,1,0.0
+Turnkey,Gemini,False,not mapped; all-query metrics only,50,14,13,,,,,,,,,,,,,,,,,,,8,0.5,1,1,1.0
+Turnkey,Overall,False,not mapped; all-query metrics only,100,20,19,,,,,,,,,,,,3,50,0.06,,,,,,,,,
+Utila,ChatGPT,False,not mapped; all-query metrics only,50,2,2,,,,,,,,,,,,,,,,,,,10,1.0,0,0,
+Utila,Gemini,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,8,1.0,1,1,1.0
+Utila,Overall,False,not mapped; all-query metrics only,100,5,5,,,,,,,,,,,,1,50,0.02,,,,,,,,,
+Worldpay,ChatGPT,False,not mapped; all-query metrics only,50,1,1,,,,,,,,,,,,,,,,,,,10,0.9,0,0,
+Worldpay,Gemini,False,not mapped; all-query metrics only,50,0,0,,,,,,,,,,,,,,,,,,,8,1.0,0,0,
+Worldpay,Overall,False,not mapped; all-query metrics only,100,1,1,,,,,,,,,,,,0,50,0.0,,,,,,,,,
+Zero Hash,ChatGPT,False,not mapped; all-query metrics only,50,10,10,,,,,,,,,,,,,,,,,,,10,1.0,2,2,1.0
+Zero Hash,Gemini,False,not mapped; all-query metrics only,50,8,8,,,,,,,,,,,,,,,,,,,8,0.75,1,1,1.0
+Zero Hash,Overall,False,not mapped; all-query metrics only,100,18,18,,,,,,,,,,,,5,50,0.1,,,,,,,,,
+Zodia Custody,ChatGPT,False,not mapped; all-query metrics only,50,3,3,,,,,,,,,,,,,,,,,,,10,1.0,1,1,1.0
+Zodia Custody,Gemini,False,not mapped; all-query metrics only,50,4,3,,,,,,,,,,,,,,,,,,,8,0.875,1,1,1.0
+Zodia Custody,Overall,False,not mapped; all-query metrics only,100,7,6,,,,,,,,,,,,1,50,0.02,,,,,,,,,

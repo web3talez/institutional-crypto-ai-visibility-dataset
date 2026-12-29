@@ -1,0 +1,73 @@
+company,category,product_presence,product_evidence_url,ai_recommendation_presence,recommendation_observation_count,owned_citation_presence,third_party_citation_presence,visible_citation_presence,valid_engine_query_observations
+Fireblocks,Blockchain infrastructure and APIs,confirmed,https://www.fireblocks.com/platforms/fireblocks-network,True,2,False,False,False,10
+Fireblocks,"Compliance, AML and blockchain intelligence",not_confirmed,https://www.fireblocks.com/,False,0,False,False,False,10
+Fireblocks,Crypto payments,confirmed,https://www.fireblocks.com/products/payments,True,9,False,True,True,10
+Fireblocks,Custody,confirmed,https://www.fireblocks.com/,True,9,True,True,True,10
+Fireblocks,Institutional trading and settlement,confirmed,https://www.fireblocks.com/platforms/fireblocks-network,True,9,True,True,True,10
+Fireblocks,Security,confirmed,https://www.fireblocks.com/,True,9,True,True,True,10
+Fireblocks,Stablecoin infrastructure,confirmed,https://www.fireblocks.com/products/payments,True,7,False,True,True,10
+Fireblocks,Tokenization and real-world assets,confirmed,https://www.fireblocks.com/products/tokenization,True,5,False,False,True,10
+Fireblocks,Wallet infrastructure,confirmed,https://www.fireblocks.com/,True,10,True,True,True,10
+Circle,Blockchain infrastructure and APIs,confirmed,https://www.circle.com/,True,2,False,False,False,10
+Circle,"Compliance, AML and blockchain intelligence",not_confirmed,https://www.circle.com/,True,1,False,False,False,10
+Circle,Crypto payments,confirmed,https://www.circle.com/use-case/payments,True,6,False,True,True,10
+Circle,Custody,confirmed,https://www.circle.com/cpn/stablecoin-payments,False,0,False,False,False,10
+Circle,Institutional trading and settlement,confirmed,https://www.circle.com/cpn/stablecoin-payments,True,2,False,False,True,10
+Circle,Security,not_confirmed,https://www.circle.com/,False,0,False,False,False,10
+Circle,Stablecoin infrastructure,confirmed,https://www.circle.com/usdc,True,8,False,True,True,10
+Circle,Tokenization and real-world assets,not_confirmed,https://www.circle.com/,True,1,False,False,False,10
+Circle,Wallet infrastructure,confirmed,https://www.circle.com/cpn/stablecoin-payments,True,2,False,False,True,10
+Chainalysis,Blockchain infrastructure and APIs,not_confirmed,https://www.chainalysis.com/product/reactor/,True,1,False,False,False,10
+Chainalysis,"Compliance, AML and blockchain intelligence",confirmed,https://www.chainalysis.com/solution/crypto-compliance/,True,10,True,True,True,10
+Chainalysis,Crypto payments,not_confirmed,https://www.chainalysis.com/financial-institutions/,True,1,False,False,False,10
+Chainalysis,Custody,not_confirmed,https://www.chainalysis.com/financial-institutions/,False,0,False,False,False,10
+Chainalysis,Institutional trading and settlement,not_confirmed,https://www.chainalysis.com/financial-institutions/,True,3,False,False,False,10
+Chainalysis,Security,confirmed,https://www.chainalysis.com/blockchain-cybersecurity/,True,1,False,False,False,10
+Chainalysis,Stablecoin infrastructure,not_confirmed,https://www.chainalysis.com/financial-institutions/,True,1,False,False,False,10
+Chainalysis,Tokenization and real-world assets,not_confirmed,https://www.chainalysis.com/financial-institutions/,False,0,False,False,False,10
+Chainalysis,Wallet infrastructure,not_confirmed,https://www.chainalysis.com/financial-institutions/,False,0,False,False,False,10
+Anchorage Digital,Blockchain infrastructure and APIs,not_confirmed,https://developers.anchorage.com/docs/settlement-process,True,2,False,False,False,10
+Anchorage Digital,"Compliance, AML and blockchain intelligence",not_confirmed,https://www.anchorage.com/about,False,0,False,False,False,10
+Anchorage Digital,Crypto payments,not_confirmed,https://www.anchorage.com/about,True,2,False,False,False,10
+Anchorage Digital,Custody,confirmed,https://www.anchorage.com/about,True,10,True,True,True,10
+Anchorage Digital,Institutional trading and settlement,confirmed,https://www.anchorage.com/platform/atlas,True,5,False,False,True,10
+Anchorage Digital,Security,confirmed,https://www.anchorage.com/about,True,6,False,True,True,10
+Anchorage Digital,Stablecoin infrastructure,confirmed,https://learn.anchorage.com/Anchorage-Digital-Stablecoins-Issuance-Primer-External.pdf,True,1,False,False,False,10
+Anchorage Digital,Tokenization and real-world assets,confirmed,https://www.anchorage.com/about,True,2,False,False,False,10
+Anchorage Digital,Wallet infrastructure,confirmed,https://www.anchorage.com/about,True,4,False,False,True,10
+Copper,Blockchain infrastructure and APIs,not_confirmed,https://copper.co/en-us/company/about,False,0,False,False,False,10
+Copper,"Compliance, AML and blockchain intelligence",not_confirmed,https://copper.co/,False,0,False,False,False,10
+Copper,Crypto payments,not_confirmed,https://copper.co/,False,0,False,False,False,10
+Copper,Custody,confirmed,https://copper.co/,True,6,False,False,True,10
+Copper,Institutional trading and settlement,confirmed,https://copper.co/en-us/solutions/clearloop-network,True,8,False,True,True,10
+Copper,Security,confirmed,https://copper.co/en-us/solutions/clearloop-network,True,8,True,True,True,10
+Copper,Stablecoin infrastructure,not_confirmed,https://copper.co/,False,0,False,False,False,10
+Copper,Tokenization and real-world assets,not_confirmed,https://copper.co/en-us/solutions/clearloop-network,True,1,False,False,False,10
+Copper,Wallet infrastructure,not_confirmed,https://copper.co/,True,2,False,False,False,10
+Ondo,Blockchain infrastructure and APIs,confirmed,https://ondo.finance/ondo-stocks,False,0,False,False,False,10
+Ondo,"Compliance, AML and blockchain intelligence",not_confirmed,https://ondo.finance/,False,0,False,False,False,10
+Ondo,Crypto payments,not_confirmed,https://ondo.finance/,False,0,False,False,False,10
+Ondo,Custody,not_confirmed,https://ondo.finance/,False,0,False,False,False,10
+Ondo,Institutional trading and settlement,confirmed,https://ondo.finance/ondo-stocks,False,0,False,False,False,10
+Ondo,Security,not_confirmed,https://ondo.finance/,False,0,False,False,False,10
+Ondo,Stablecoin infrastructure,not_confirmed,https://ondo.finance/,False,0,False,False,False,10
+Ondo,Tokenization and real-world assets,confirmed,https://ondo.finance/ondo-stocks,True,4,False,True,True,10
+Ondo,Wallet infrastructure,not_confirmed,https://ondo.finance/,False,0,False,False,False,10
+Alchemy,Blockchain infrastructure and APIs,confirmed,https://www.alchemy.com/docs,True,9,True,True,True,10
+Alchemy,"Compliance, AML and blockchain intelligence",not_confirmed,https://www.alchemy.com/,False,0,False,False,False,10
+Alchemy,Crypto payments,not_confirmed,https://www.alchemy.com/,True,1,False,False,False,10
+Alchemy,Custody,not_confirmed,https://www.alchemy.com/,True,1,True,False,True,10
+Alchemy,Institutional trading and settlement,not_confirmed,https://www.alchemy.com/,True,1,False,False,False,10
+Alchemy,Security,not_confirmed,https://www.alchemy.com/,True,2,True,False,True,10
+Alchemy,Stablecoin infrastructure,not_confirmed,https://www.alchemy.com/,False,0,False,False,False,10
+Alchemy,Tokenization and real-world assets,not_confirmed,https://www.alchemy.com/,False,0,False,False,False,10
+Alchemy,Wallet infrastructure,confirmed,https://www.alchemy.com/docs/wallets,False,0,False,False,False,10
+QuickNode,Blockchain infrastructure and APIs,confirmed,https://www.quicknode.com/,True,9,True,True,True,10
+QuickNode,"Compliance, AML and blockchain intelligence",not_confirmed,https://www.quicknode.com/,False,0,False,False,False,10
+QuickNode,Crypto payments,not_confirmed,https://www.quicknode.com/,True,1,False,False,False,10
+QuickNode,Custody,not_confirmed,https://www.quicknode.com/,False,0,False,False,False,10
+QuickNode,Institutional trading and settlement,not_confirmed,https://www.quicknode.com/,True,1,False,False,False,10
+QuickNode,Security,not_confirmed,https://www.quicknode.com/,False,0,False,False,False,10
+QuickNode,Stablecoin infrastructure,not_confirmed,https://www.quicknode.com/,False,0,False,False,False,10
+QuickNode,Tokenization and real-world assets,not_confirmed,https://www.quicknode.com/,False,0,False,False,False,10
+QuickNode,Wallet infrastructure,confirmed,https://www.quicknode.com/,False,0,False,False,False,10
