@@ -1,0 +1,111 @@
+{
+  "publisher": "Web3talez",
+  "dataset_version": "1.0.0",
+  "observation_date": "2026-10-08",
+  "release_date": "2026-12-29",
+  "source_archive_name": "institutional-crypto-ai-visibility-benchmark-2026-10-08.zip",
+  "source_archive_sha256": "a113d997623fe9395f3e6b6f97ccd9a9266f6e90078a2fb7edfbbeac3f97f1fc",
+  "supporting_website_audit_date": "2026-10-21",
+  "original_research_url": "https://web3talez.com/research/which-institutional-crypto-companies",
+  "original_substack_url": "https://web3talez.substack.com/p/which-institutional-crypto-companies",
+  "source_tables": [
+    {
+      "source_name": "citation_source_analysis.csv",
+      "source_sha256": "ca9da671860c11d946e8009e0dedc0ce5e4e58674ba5891f8d280a4d5fd69012",
+      "rows": 630,
+      "release_table": "data/raw/citation_source_analysis"
+    },
+    {
+      "source_name": "commercial_query_gaps.csv",
+      "source_sha256": "166f286b3de600a50a8f7540b85453461b0a81d18971c442d1bcef153b2e7748",
+      "rows": 105,
+      "release_table": "data/source_summaries/commercial_query_gaps"
+    },
+    {
+      "source_name": "company_category_matrix.csv",
+      "source_sha256": "d5e15b0c66754ad53a2d5a1e78e9107b4e833b2027a630f3b9d17d107eff9d43",
+      "rows": 72,
+      "release_table": "data/source_summaries/company_category_matrix"
+    },
+    {
+      "source_name": "company_visibility_summary.csv",
+      "source_sha256": "00f1d7c54b3307a6bbd2a9b4af3937b0b42da43357654c8b435d25a5541621bf",
+      "rows": 228,
+      "release_table": "data/source_summaries/company_visibility_summary"
+    },
+    {
+      "source_name": "queries.csv",
+      "source_sha256": "c3cad5e49ff418c60b2c73a791b18b7a73dfe88d2471bc0968b3b30efa1478bd",
+      "rows": 50,
+      "release_table": "data/raw/queries"
+    },
+    {
+      "source_name": "query_level_results.csv",
+      "source_sha256": "e25e467aea41399bdc7bdaba9e3cd56a81cfc8854b3cd1c717dccb2e6050dbd5",
+      "rows": 1544,
+      "release_table": "data/raw/query_level_results"
+    },
+    {
+      "source_name": "raw_responses.csv",
+      "source_sha256": "ba148f5b66b007da3ac981ae048e0db9e8b2ff09f6f536c7809aecf764290446",
+      "rows": 152,
+      "release_table": "data/raw/raw_responses"
+    },
+    {
+      "source_name": "web3talez_institutional_crypto_categories.csv",
+      "source_sha256": "8b6833d14c42c8a27bdb8ca0b78d99060bdb9a6af5427f53d673cad94d2f9b84",
+      "rows": 10,
+      "release_table": "data/supporting/web3talez_institutional_crypto_categories"
+    },
+    {
+      "source_name": "web3talez_gemini_cited_websites.csv",
+      "source_sha256": "438dd6048c2144ec84ad59edbbacae3921c465cde10c28435f0507d8643b4ab4",
+      "rows": 5,
+      "release_table": "data/supporting/web3talez_gemini_cited_websites"
+    },
+    {
+      "source_name": "Fireblocks-Deep-Research-first/categories.csv",
+      "source_sha256": "1eedbe2ed2cf3ab9fa0008af95e5e7801b2f07af1d1de85d28363d33c0976524",
+      "rows": 9,
+      "release_table": "data/supporting/website_audit_first_categories"
+    },
+    {
+      "source_name": "Fireblocks-Deep-Research-first/links-sample.csv",
+      "source_sha256": "f923ea86dc3ca611a6624092b9592e94fbe62e07c05d578fa9d77a0e98376cc6",
+      "rows": 12,
+      "release_table": "data/supporting/website_audit_first_links_sample"
+    },
+    {
+      "source_name": "Fireblocks-Deep-Research-first/pages-sample.csv",
+      "source_sha256": "600306d3a17afd4748e9423e5936270bb09fbe03d800038e4ffe1bac98ff7078",
+      "rows": 12,
+      "release_table": "data/supporting/website_audit_first_pages_sample"
+    },
+    {
+      "source_name": "Fireblocks-Deep-Research-latest/categories.csv",
+      "source_sha256": "8779682dd38b257f7c4f85f521d0fbed34605cff1ef46038b36e7376b44d81e3",
+      "rows": 10,
+      "release_table": "data/supporting/website_audit_latest_categories"
+    },
+    {
+      "source_name": "Fireblocks-Deep-Research-latest/pages-sample.csv",
+      "source_sha256": "ef840834787f2e88b45cd7a0a2270edecab1ca15b0fe4e1e318c513aac42c373",
+      "rows": 6,
+      "release_table": "data/supporting/website_audit_latest_pages_sample"
+    }
+  ],
+  "public_transformations": [
+    {
+      "file": "raw_responses.csv",
+      "field": "conversation_url",
+      "rows": 152,
+      "change": "Private account conversation URLs omitted. A one-way SHA-256 reference preserves linkage without exposing private conversation addresses."
+    },
+    {
+      "file": "methodology.md",
+      "change": "Removed the private account email address and local Chrome profile name. Retained authentication and VPN conditions."
+    }
+  ],
+  "source_preservation": "Original private files remain unchanged. CSV/JSON exports preserve source field values and row order except the documented privacy redactions. Added primary views and analyses are reproducible derivatives, not replacement source observations.",
+  "missing_material": "Complete Fireblocks website page/link datasets were not recovered; only report narrative, totals, displayed samples and two public source snapshots are supplied."
+}

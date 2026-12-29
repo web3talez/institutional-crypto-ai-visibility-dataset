@@ -1,0 +1,863 @@
+[
+  {
+    "path": "data/processed/branded_prompt_sensitivity.csv",
+    "rows": 2,
+    "columns": [
+      "scope",
+      "company",
+      "eligible_answers",
+      "recommendations",
+      "first_choices",
+      "recommendation_rate"
+    ],
+    "empty_cells": {
+      "scope": 0,
+      "company": 0,
+      "eligible_answers": 0,
+      "recommendations": 0,
+      "first_choices": 0,
+      "recommendation_rate": 0
+    },
+    "sha256": "88e55bed4354e1534f832ec2fbd8d644708e50bfa39adcaa0100765637eed21d"
+  },
+  {
+    "path": "data/processed/category_recommendations.csv",
+    "rows": 222,
+    "columns": [
+      "category",
+      "company",
+      "recommendation_answers",
+      "answer_denominator",
+      "is_category_leader"
+    ],
+    "empty_cells": {
+      "category": 0,
+      "company": 0,
+      "recommendation_answers": 0,
+      "answer_denominator": 0,
+      "is_category_leader": 0
+    },
+    "sha256": "2fcc4fd4da6a651125ccd3c5a8198cdf47aee96b323d07bc1ef7e6c1c8ef9ea9"
+  },
+  {
+    "path": "data/processed/fireblocks_intent_comparison.csv",
+    "rows": 3,
+    "columns": [
+      "scope",
+      "company",
+      "answer_denominator",
+      "recommendations",
+      "first_choices",
+      "recommendation_rate"
+    ],
+    "empty_cells": {
+      "scope": 0,
+      "company": 0,
+      "answer_denominator": 0,
+      "recommendations": 0,
+      "first_choices": 0,
+      "recommendation_rate": 0
+    },
+    "sha256": "dd46dcbaad0e875b9e36eb6bf28201a698f99958ecaff09f7d631cfcf678dcab"
+  },
+  {
+    "path": "data/processed/first_choices_by_engine.csv",
+    "rows": 41,
+    "columns": [
+      "engine",
+      "company",
+      "first_choice_answers",
+      "all_answer_denominator"
+    ],
+    "empty_cells": {
+      "engine": 0,
+      "company": 0,
+      "first_choice_answers": 0,
+      "all_answer_denominator": 0
+    },
+    "sha256": "e9ba55806841324d6b2043ddbd64e83ec3fa2679d74ba28f900b6544b92971e4"
+  },
+  {
+    "path": "data/processed/gemini_citation_domains.csv",
+    "rows": 68,
+    "columns": [
+      "domain",
+      "citation_occurrences",
+      "distinct_base_urls",
+      "distinct_answers"
+    ],
+    "empty_cells": {
+      "domain": 0,
+      "citation_occurrences": 0,
+      "distinct_base_urls": 0,
+      "distinct_answers": 0
+    },
+    "sha256": "c0f2ccc1b0dba77b91093e9d29727c66669cb667100213cf92f9e8ae10ecb7eb"
+  },
+  {
+    "path": "data/processed/gemini_citation_page_types.csv",
+    "rows": 9,
+    "columns": [
+      "page_type",
+      "citation_occurrences",
+      "citation_denominator",
+      "distinct_base_urls_with_this_occurrence_label",
+      "share"
+    ],
+    "empty_cells": {
+      "page_type": 0,
+      "citation_occurrences": 0,
+      "citation_denominator": 0,
+      "distinct_base_urls_with_this_occurrence_label": 0,
+      "share": 0
+    },
+    "sha256": "ab403ed632aa2c542701cac4b86d5a38300e2bec4d161f82ed87159a6ed9daad"
+  },
+  {
+    "path": "data/processed/gemini_exact_citations.csv",
+    "rows": 228,
+    "columns": [
+      "query_id",
+      "engine",
+      "run_number",
+      "citation_index",
+      "url",
+      "url_status",
+      "domain",
+      "source_label",
+      "associated_company",
+      "association_basis",
+      "ownership",
+      "direct_support",
+      "page_type",
+      "visible_marker"
+    ],
+    "empty_cells": {
+      "query_id": 0,
+      "engine": 0,
+      "run_number": 0,
+      "citation_index": 0,
+      "url": 0,
+      "url_status": 0,
+      "domain": 0,
+      "source_label": 228,
+      "associated_company": 202,
+      "association_basis": 0,
+      "ownership": 0,
+      "direct_support": 0,
+      "page_type": 0,
+      "visible_marker": 228
+    },
+    "sha256": "4dad3cfdf26f11a066aaa00c5c65016322ecb265d7a25d5be55517a51643043f"
+  },
+  {
+    "path": "data/processed/gemini_unique_page_types.csv",
+    "rows": 9,
+    "columns": [
+      "page_type",
+      "unique_pages_first_occurrence_label",
+      "unique_page_denominator"
+    ],
+    "empty_cells": {
+      "page_type": 0,
+      "unique_pages_first_occurrence_label": 0,
+      "unique_page_denominator": 0
+    },
+    "sha256": "d1340da304e9fd7adec747d831a29795d2814a5f7ceceb5cbdd054365455950c"
+  },
+  {
+    "path": "data/processed/gemini_unique_pages.csv",
+    "rows": 83,
+    "columns": [
+      "base_url",
+      "first_occurrence_page_type",
+      "all_occurrence_page_types",
+      "citation_occurrences",
+      "distinct_answers",
+      "classification_conflict"
+    ],
+    "empty_cells": {
+      "base_url": 0,
+      "first_occurrence_page_type": 0,
+      "all_occurrence_page_types": 0,
+      "citation_occurrences": 0,
+      "distinct_answers": 0,
+      "classification_conflict": 0
+    },
+    "sha256": "f45f88a1c655205d9ab5dc751b1f0e0431e846258cc63de8a700aa120febe55b"
+  },
+  {
+    "path": "data/processed/primary_citations.csv",
+    "rows": 535,
+    "columns": [
+      "query_id",
+      "engine",
+      "run_number",
+      "citation_index",
+      "url",
+      "url_status",
+      "domain",
+      "source_label",
+      "associated_company",
+      "association_basis",
+      "ownership",
+      "direct_support",
+      "page_type",
+      "visible_marker"
+    ],
+    "empty_cells": {
+      "query_id": 0,
+      "engine": 0,
+      "run_number": 0,
+      "citation_index": 0,
+      "url": 307,
+      "url_status": 0,
+      "domain": 116,
+      "source_label": 228,
+      "associated_company": 280,
+      "association_basis": 0,
+      "ownership": 0,
+      "direct_support": 0,
+      "page_type": 0,
+      "visible_marker": 228
+    },
+    "sha256": "d1e15bd8cbe302bbdc443c85c4d4a5b34715bfbce5cbb060c58811d7a5a778bb"
+  },
+  {
+    "path": "data/processed/primary_recommendations.csv",
+    "rows": 1307,
+    "columns": [
+      "query_id",
+      "query",
+      "category",
+      "intent_type",
+      "engine",
+      "model_version",
+      "run_number",
+      "timestamp_end",
+      "company",
+      "tested_company",
+      "mentioned",
+      "recommended",
+      "recommendation_rank",
+      "rank_band",
+      "first_choice",
+      "supported_by_visible_citation",
+      "owned_citation",
+      "third_party_citation",
+      "direct_support_assessment",
+      "citation_evidence",
+      "mentioned_not_recommended",
+      "recommended_not_cited",
+      "rank_basis"
+    ],
+    "empty_cells": {
+      "query_id": 0,
+      "query": 0,
+      "category": 0,
+      "intent_type": 0,
+      "engine": 0,
+      "model_version": 0,
+      "run_number": 0,
+      "timestamp_end": 0,
+      "company": 0,
+      "tested_company": 0,
+      "mentioned": 0,
+      "recommended": 0,
+      "recommendation_rank": 619,
+      "rank_band": 619,
+      "first_choice": 0,
+      "supported_by_visible_citation": 0,
+      "owned_citation": 0,
+      "third_party_citation": 0,
+      "direct_support_assessment": 0,
+      "citation_evidence": 1086,
+      "mentioned_not_recommended": 0,
+      "recommended_not_cited": 0,
+      "rank_basis": 0
+    },
+    "sha256": "dac097b56a2a93102ddfe8a56ca10ffebc143d7659e5fc89bd944380661560fb"
+  },
+  {
+    "path": "data/processed/primary_responses.csv",
+    "rows": 100,
+    "columns": [
+      "query_id",
+      "query",
+      "category",
+      "intent_type",
+      "engine",
+      "model_version",
+      "settings_json",
+      "run_number",
+      "timestamp_start",
+      "timestamp_end",
+      "temporary_chat",
+      "search_browsing_status",
+      "status",
+      "failure_reason",
+      "conversation_url",
+      "citation_count",
+      "raw_response",
+      "conversation_reference_sha256"
+    ],
+    "empty_cells": {
+      "query_id": 0,
+      "query": 0,
+      "category": 0,
+      "intent_type": 0,
+      "engine": 0,
+      "model_version": 0,
+      "settings_json": 0,
+      "run_number": 0,
+      "timestamp_start": 0,
+      "timestamp_end": 0,
+      "temporary_chat": 0,
+      "search_browsing_status": 0,
+      "status": 0,
+      "failure_reason": 100,
+      "conversation_url": 100,
+      "citation_count": 0,
+      "raw_response": 0,
+      "conversation_reference_sha256": 0
+    },
+    "sha256": "1fe5658da6a956ad36866789b2cef34004b0bfca889e301ed652e276a9f7b318"
+  },
+  {
+    "path": "data/processed/repeat_stability.csv",
+    "rows": 2,
+    "columns": [
+      "engine",
+      "matched_queries",
+      "company_query_pair_denominator",
+      "recommended_changed",
+      "recommended_change_rate",
+      "first_choice_changed",
+      "first_choice_change_rate",
+      "supported_by_visible_citation_changed",
+      "supported_by_visible_citation_change_rate"
+    ],
+    "empty_cells": {
+      "engine": 0,
+      "matched_queries": 0,
+      "company_query_pair_denominator": 0,
+      "recommended_changed": 0,
+      "recommended_change_rate": 0,
+      "first_choice_changed": 0,
+      "first_choice_change_rate": 0,
+      "supported_by_visible_citation_changed": 0,
+      "supported_by_visible_citation_change_rate": 0
+    },
+    "sha256": "8817d5c06e0e102fdb1d0ebf8b0e681bf12cd73b5db2d023d04abdfebe099557"
+  },
+  {
+    "path": "data/processed/source_summary_reconciliation.csv",
+    "rows": 408,
+    "columns": [
+      "company",
+      "engine",
+      "field",
+      "source_value",
+      "recomputed_value",
+      "matches"
+    ],
+    "empty_cells": {
+      "company": 0,
+      "engine": 0,
+      "field": 0,
+      "source_value": 0,
+      "recomputed_value": 0,
+      "matches": 0
+    },
+    "sha256": "8806386e729d9f732039b11fa75fc021027ff269594bdcd84b8914f5f16b7c81"
+  },
+  {
+    "path": "data/processed/tested_company_rates.csv",
+    "rows": 24,
+    "columns": [
+      "company",
+      "engine",
+      "eligible_observations",
+      "mention_numerator",
+      "mention_rate",
+      "recommendation_numerator",
+      "recommendation_rate",
+      "first_choice_numerator",
+      "first_choice_rate",
+      "citation_numerator",
+      "citation_rate",
+      "owned_citation_numerator",
+      "owned_citation_rate",
+      "all_query_mentions",
+      "all_query_recommendations",
+      "commercial_recommendation_numerator",
+      "commercial_eligible_denominator",
+      "commercial_recommendation_rate",
+      "confirmed_product_categories",
+      "confirmed_categories_with_recommendation",
+      "query_groups_with_recommendation",
+      "cross_engine_both_numerator",
+      "matched_query_denominator",
+      "cross_engine_visibility_share"
+    ],
+    "empty_cells": {
+      "company": 0,
+      "engine": 0,
+      "eligible_observations": 0,
+      "mention_numerator": 0,
+      "mention_rate": 0,
+      "recommendation_numerator": 0,
+      "recommendation_rate": 0,
+      "first_choice_numerator": 0,
+      "first_choice_rate": 0,
+      "citation_numerator": 0,
+      "citation_rate": 0,
+      "owned_citation_numerator": 0,
+      "owned_citation_rate": 0,
+      "all_query_mentions": 0,
+      "all_query_recommendations": 0,
+      "commercial_recommendation_numerator": 0,
+      "commercial_eligible_denominator": 0,
+      "commercial_recommendation_rate": 0,
+      "confirmed_product_categories": 0,
+      "confirmed_categories_with_recommendation": 0,
+      "query_groups_with_recommendation": 0,
+      "cross_engine_both_numerator": 16,
+      "matched_query_denominator": 16,
+      "cross_engine_visibility_share": 16
+    },
+    "sha256": "53e1579961f2d3106968b034d44e9c87b0246bc398487af0655902f9f82d5aa8"
+  },
+  {
+    "path": "data/processed/unbranded_custody_comparison.csv",
+    "rows": 4,
+    "columns": [
+      "company",
+      "answer_denominator",
+      "recommendations",
+      "first_choices"
+    ],
+    "empty_cells": {
+      "company": 0,
+      "answer_denominator": 0,
+      "recommendations": 0,
+      "first_choices": 0
+    },
+    "sha256": "efe7350bbdf05a2ffcc1c31596b3062f51680096d5dcdb6e3711b831cfce9092"
+  },
+  {
+    "path": "data/raw/citation_source_analysis.csv",
+    "rows": 630,
+    "columns": [
+      "query_id",
+      "engine",
+      "run_number",
+      "citation_index",
+      "url",
+      "url_status",
+      "domain",
+      "source_label",
+      "associated_company",
+      "association_basis",
+      "ownership",
+      "direct_support",
+      "page_type",
+      "visible_marker"
+    ],
+    "empty_cells": {
+      "query_id": 0,
+      "engine": 0,
+      "run_number": 0,
+      "citation_index": 0,
+      "url": 374,
+      "url_status": 0,
+      "domain": 144,
+      "source_label": 256,
+      "associated_company": 327,
+      "association_basis": 0,
+      "ownership": 0,
+      "direct_support": 0,
+      "page_type": 0,
+      "visible_marker": 256
+    },
+    "sha256": "b0acac3e3c62321af2513e5ddee79b2570ac1a43c333e0749c0c6fdcde4685aa"
+  },
+  {
+    "path": "data/raw/queries.csv",
+    "rows": 50,
+    "columns": [
+      "query_id",
+      "category",
+      "intent_type",
+      "query"
+    ],
+    "empty_cells": {
+      "query_id": 0,
+      "category": 0,
+      "intent_type": 0,
+      "query": 0
+    },
+    "sha256": "a13f39e64d7848de1ac023d79849df8c36d45bec597d9f59cf74fd9eddc51aa3"
+  },
+  {
+    "path": "data/raw/query_level_results.csv",
+    "rows": 1544,
+    "columns": [
+      "query_id",
+      "query",
+      "category",
+      "intent_type",
+      "engine",
+      "model_version",
+      "run_number",
+      "timestamp_end",
+      "company",
+      "tested_company",
+      "mentioned",
+      "recommended",
+      "recommendation_rank",
+      "rank_band",
+      "first_choice",
+      "supported_by_visible_citation",
+      "owned_citation",
+      "third_party_citation",
+      "direct_support_assessment",
+      "citation_evidence",
+      "mentioned_not_recommended",
+      "recommended_not_cited",
+      "rank_basis"
+    ],
+    "empty_cells": {
+      "query_id": 0,
+      "query": 0,
+      "category": 0,
+      "intent_type": 0,
+      "engine": 0,
+      "model_version": 0,
+      "run_number": 0,
+      "timestamp_end": 0,
+      "company": 0,
+      "tested_company": 0,
+      "mentioned": 0,
+      "recommended": 0,
+      "recommendation_rank": 732,
+      "rank_band": 732,
+      "first_choice": 0,
+      "supported_by_visible_citation": 0,
+      "owned_citation": 0,
+      "third_party_citation": 0,
+      "direct_support_assessment": 0,
+      "citation_evidence": 1278,
+      "mentioned_not_recommended": 0,
+      "recommended_not_cited": 0,
+      "rank_basis": 0
+    },
+    "sha256": "719401f2addc97e173e8a1184a1946a9a281f7a89503ae20bb9282707becc434"
+  },
+  {
+    "path": "data/raw/raw_responses.csv",
+    "rows": 152,
+    "columns": [
+      "query_id",
+      "query",
+      "category",
+      "intent_type",
+      "engine",
+      "model_version",
+      "settings_json",
+      "run_number",
+      "timestamp_start",
+      "timestamp_end",
+      "temporary_chat",
+      "search_browsing_status",
+      "status",
+      "failure_reason",
+      "conversation_url",
+      "citation_count",
+      "raw_response",
+      "conversation_reference_sha256"
+    ],
+    "empty_cells": {
+      "query_id": 0,
+      "query": 0,
+      "category": 0,
+      "intent_type": 0,
+      "engine": 0,
+      "model_version": 0,
+      "settings_json": 0,
+      "run_number": 0,
+      "timestamp_start": 0,
+      "timestamp_end": 0,
+      "temporary_chat": 0,
+      "search_browsing_status": 0,
+      "status": 0,
+      "failure_reason": 118,
+      "conversation_url": 152,
+      "citation_count": 0,
+      "raw_response": 0,
+      "conversation_reference_sha256": 0
+    },
+    "sha256": "6673f285390adbd92abbd73be2835316ffaee70b7bce8d2a2c8d87b5a4bf3edb"
+  },
+  {
+    "path": "data/source_summaries/commercial_query_gaps.csv",
+    "rows": 105,
+    "columns": [
+      "company",
+      "query_id",
+      "query",
+      "category",
+      "intent_type",
+      "engine",
+      "company_mentioned",
+      "company_cited",
+      "competitors_recommended",
+      "content_opportunity_hypothesis",
+      "causality_note"
+    ],
+    "empty_cells": {
+      "company": 0,
+      "query_id": 0,
+      "query": 0,
+      "category": 0,
+      "intent_type": 0,
+      "engine": 0,
+      "company_mentioned": 0,
+      "company_cited": 0,
+      "competitors_recommended": 0,
+      "content_opportunity_hypothesis": 0,
+      "causality_note": 0
+    },
+    "sha256": "ebb0e107aa75ca9a7c745e344c9a40a1e0e345ba3ae121fb2371275d338dabe2"
+  },
+  {
+    "path": "data/source_summaries/company_category_matrix.csv",
+    "rows": 72,
+    "columns": [
+      "company",
+      "category",
+      "product_presence",
+      "product_evidence_url",
+      "ai_recommendation_presence",
+      "recommendation_observation_count",
+      "owned_citation_presence",
+      "third_party_citation_presence",
+      "visible_citation_presence",
+      "valid_engine_query_observations"
+    ],
+    "empty_cells": {
+      "company": 0,
+      "category": 0,
+      "product_presence": 0,
+      "product_evidence_url": 0,
+      "ai_recommendation_presence": 0,
+      "recommendation_observation_count": 0,
+      "owned_citation_presence": 0,
+      "third_party_citation_presence": 0,
+      "visible_citation_presence": 0,
+      "valid_engine_query_observations": 0
+    },
+    "sha256": "08749591bc2d508b5fefa253fba811fa14868053c7db777465e3c249f99b00f1"
+  },
+  {
+    "path": "data/source_summaries/company_visibility_summary.csv",
+    "rows": 228,
+    "columns": [
+      "company",
+      "engine",
+      "tested_company",
+      "eligibility_scope",
+      "all_tested_observations",
+      "all_query_mentions",
+      "all_query_recommendations",
+      "eligible_observations",
+      "mention_numerator",
+      "mention_rate",
+      "recommendation_numerator",
+      "recommendation_rate",
+      "first_choice_numerator",
+      "first_choice_rate",
+      "citation_numerator",
+      "citation_rate",
+      "owned_citation_numerator",
+      "owned_citation_rate",
+      "cross_engine_both_numerator",
+      "matched_query_denominator",
+      "cross_engine_visibility_share",
+      "category_coverage",
+      "commercial_recommendation_numerator",
+      "commercial_eligible_denominator",
+      "commercial_recommendation_rate",
+      "repeat_matched_queries",
+      "recommendation_consistency_rate",
+      "rank_consistency_numerator",
+      "rank_consistency_denominator",
+      "rank_consistency_rate"
+    ],
+    "empty_cells": {
+      "company": 0,
+      "engine": 0,
+      "tested_company": 0,
+      "eligibility_scope": 0,
+      "all_tested_observations": 0,
+      "all_query_mentions": 0,
+      "all_query_recommendations": 0,
+      "eligible_observations": 204,
+      "mention_numerator": 204,
+      "mention_rate": 204,
+      "recommendation_numerator": 204,
+      "recommendation_rate": 204,
+      "first_choice_numerator": 204,
+      "first_choice_rate": 204,
+      "citation_numerator": 204,
+      "citation_rate": 204,
+      "owned_citation_numerator": 204,
+      "owned_citation_rate": 204,
+      "cross_engine_both_numerator": 152,
+      "matched_query_denominator": 152,
+      "cross_engine_visibility_share": 152,
+      "category_coverage": 204,
+      "commercial_recommendation_numerator": 204,
+      "commercial_eligible_denominator": 204,
+      "commercial_recommendation_rate": 204,
+      "repeat_matched_queries": 76,
+      "recommendation_consistency_rate": 76,
+      "rank_consistency_numerator": 76,
+      "rank_consistency_denominator": 76,
+      "rank_consistency_rate": 164
+    },
+    "sha256": "e25bc862be3afb7ef32aae0210067252b3aa602f24f6740d0a8093aeb3f73727"
+  },
+  {
+    "path": "data/supporting/manuscript_link_inventory.csv",
+    "rows": 31,
+    "columns": [
+      "link_id",
+      "link_text",
+      "url",
+      "source_document",
+      "verification_scope"
+    ],
+    "empty_cells": {
+      "link_id": 0,
+      "link_text": 0,
+      "url": 0,
+      "source_document": 0,
+      "verification_scope": 0
+    },
+    "sha256": "d3bb61cac531ed52f1cd57b5b040e678f8fb4bda1eefe425ba12afe3fbff5776"
+  },
+  {
+    "path": "data/supporting/web3talez_gemini_cited_websites.csv",
+    "rows": 5,
+    "columns": [
+      "Website",
+      "Times cited",
+      "Different pages cited"
+    ],
+    "empty_cells": {
+      "Website": 0,
+      "Times cited": 0,
+      "Different pages cited": 0
+    },
+    "sha256": "80710780f5ecf7eddb7a329b6c4fbccc7e37b078a49a1b7e21e45588723abff0"
+  },
+  {
+    "path": "data/supporting/web3talez_institutional_crypto_categories.csv",
+    "rows": 10,
+    "columns": [
+      "Use case",
+      "Companies recommended",
+      "Frequency"
+    ],
+    "empty_cells": {
+      "Use case": 0,
+      "Companies recommended": 0,
+      "Frequency": 0
+    },
+    "sha256": "b8e45d35163fb598687673b61e95bf9413063162b3ef13dd47d2c99adef68a27"
+  },
+  {
+    "path": "data/supporting/website_audit_first_categories.csv",
+    "rows": 9,
+    "columns": [
+      "category",
+      "count",
+      "share_pct"
+    ],
+    "empty_cells": {
+      "category": 0,
+      "count": 0,
+      "share_pct": 0
+    },
+    "sha256": "cf5269f86b11d58dc372cbe43aad2afdb61895b91ccd82e51699ec57efba1fc1"
+  },
+  {
+    "path": "data/supporting/website_audit_first_links_sample.csv",
+    "rows": 12,
+    "columns": [
+      "Source",
+      "Target",
+      "Anchor/context",
+      "Relationship"
+    ],
+    "empty_cells": {
+      "Source": 0,
+      "Target": 0,
+      "Anchor/context": 0,
+      "Relationship": 0
+    },
+    "sha256": "b76c176a023c09c9d9fef1eabc0c3ec920119eea6afb8867fa024d5760461bf4"
+  },
+  {
+    "path": "data/supporting/website_audit_first_pages_sample.csv",
+    "rows": 12,
+    "columns": [
+      "URL",
+      "Type",
+      "Title",
+      "Publication/update date",
+      "Crawlability"
+    ],
+    "empty_cells": {
+      "URL": 0,
+      "Type": 0,
+      "Title": 1,
+      "Publication/update date": 11,
+      "Crawlability": 0
+    },
+    "sha256": "303bf04f3ab642b15f9d12b125b64677df784a2fafc227e28d33d4bf82889959"
+  },
+  {
+    "path": "data/supporting/website_audit_latest_categories.csv",
+    "rows": 10,
+    "columns": [
+      "Category",
+      "Audited pages"
+    ],
+    "empty_cells": {
+      "Category": 0,
+      "Audited pages": 0
+    },
+    "sha256": "900c63329414ecebf5e574d660e4eb072571866cc5661592ca713cb7a6c2b34e"
+  },
+  {
+    "path": "data/supporting/website_audit_latest_pages_sample.csv",
+    "rows": 6,
+    "columns": [
+      "URL",
+      "Type",
+      "Title",
+      "Verifiable date",
+      "Primary use case"
+    ],
+    "empty_cells": {
+      "URL": 0,
+      "Type": 0,
+      "Title": 0,
+      "Verifiable date": 0,
+      "Primary use case": 0
+    },
+    "sha256": "a5ad4f02bc1f291f5bc50645763d207ab4bdca65930bcbdf306c7b440a169fcc"
+  }
+]
