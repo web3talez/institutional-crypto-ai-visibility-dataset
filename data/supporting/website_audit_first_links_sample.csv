@@ -1,0 +1,13 @@
+Source,Target,Anchor/context,Relationship
+/,/products/wallets,Wallets,global navigation
+/,/products/treasury-management,Treasury management,global navigation
+/,/products/payments,Payments,global navigation
+/,/solutions/digital-asset-infrastructure,Digital asset infrastructure,global navigation
+/,/solutions/stablecoin-infrastructure,Stablecoin infrastructure,global navigation
+/,/industry/trading-firms,Trading firms,global navigation
+/,/industry/banks,Financial institutions,global navigation
+/,/use-case/corporate-treasury,Corporate Treasury,global navigation
+/,/developers,Developers,global navigation
+/,/resources,Reports and guides,global navigation
+/,/customers/revolut,Revolut,homepage feature
+/llms.txt,various Fireblocks pages,manifest enumeration,robots-declared sitemap/manifest

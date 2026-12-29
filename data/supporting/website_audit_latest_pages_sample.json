@@ -1,0 +1,44 @@
+[
+  {
+    "URL": "fireblocks.com/pricing",
+    "Type": "Pricing",
+    "Title": "Fireblocks Pricing",
+    "Verifiable date": "unverifiable",
+    "Primary use case": "Compare Fireblocks plans"
+  },
+  {
+    "URL": "fireblocks.com/products/wallets",
+    "Type": "Products",
+    "Title": "Wallets | Fireblocks",
+    "Verifiable date": "unverifiable",
+    "Primary use case": "Evaluate wallet infrastructure"
+  },
+  {
+    "URL": "fireblocks.com/industry/trading-firms",
+    "Type": "Industries",
+    "Title": "Trading Firms | Industry | Fireblocks",
+    "Verifiable date": "unverifiable",
+    "Primary use case": "Institutional crypto trading"
+  },
+  {
+    "URL": "fireblocks.com/report/buyers-guide-exchanges",
+    "Type": "Guides",
+    "Title": "Fireblocks Buyer’s Guide for Exchanges",
+    "Verifiable date": "2026-09-24",
+    "Primary use case": "Select exchange infrastructure"
+  },
+  {
+    "URL": "fireblocks.com/report/compare-business-accounts",
+    "Type": "Comparisons",
+    "Title": "Business Account Comparison: Fireblocks Business Accounts vs. Privy vs. Turnkey",
+    "Verifiable date": "2026-10-19",
+    "Primary use case": "Compare business-account infrastructure"
+  },
+  {
+    "URL": "fireblocks.com/customers/block-earner",
+    "Type": "Customer stories",
+    "Title": "Block Earner | Fireblocks",
+    "Verifiable date": "2026-06-26",
+    "Primary use case": "Crypto-backed lending infrastructure"
+  }
+]

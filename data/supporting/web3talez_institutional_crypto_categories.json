@@ -1,0 +1,52 @@
+[
+  {
+    "Use case": "Institutional crypto custody",
+    "Companies recommended": "Anchorage Digital, Fireblocks, BitGo",
+    "Frequency": "10/10, 9/10, 7/10"
+  },
+  {
+    "Use case": "Crypto compliance and AML",
+    "Companies recommended": "Chainalysis, Elliptic",
+    "Frequency": "10/10 each"
+  },
+  {
+    "Use case": "Crypto payments",
+    "Companies recommended": "BVNK, Bridge",
+    "Frequency": "10/10, 9/10"
+  },
+  {
+    "Use case": "Stablecoin infrastructure",
+    "Companies recommended": "Bridge, BVNK, Circle",
+    "Frequency": "9/10, 8/10, 8/10"
+  },
+  {
+    "Use case": "Blockchain APIs",
+    "Companies recommended": "Alchemy, QuickNode",
+    "Frequency": "9/10 each"
+  },
+  {
+    "Use case": "Asset tokenization",
+    "Companies recommended": "Securitize",
+    "Frequency": "7/10"
+  },
+  {
+    "Use case": "Institutional wallet infrastructure",
+    "Companies recommended": "Fireblocks",
+    "Frequency": "10/10"
+  },
+  {
+    "Use case": "Institutional trading and settlement",
+    "Companies recommended": "Fireblocks, Copper",
+    "Frequency": "9/10, 8/10"
+  },
+  {
+    "Use case": "Digital asset security",
+    "Companies recommended": "Fireblocks",
+    "Frequency": "9/10"
+  },
+  {
+    "Use case": "Commercial comparisons and buyer intent",
+    "Companies recommended": "Fireblocks",
+    "Frequency": "10/10"
+  }
+]

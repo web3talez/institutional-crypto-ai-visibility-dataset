@@ -1,0 +1,219 @@
+[
+  {
+    "link_id": "L001",
+    "link_text": "stablecoins and payments",
+    "url": "https://www.fireblocks.com/resource-hub/stablecoins-payments",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L002",
+    "link_text": "wallets and custody",
+    "url": "https://www.fireblocks.com/resource-hub/wallets-digital-asset-custody",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L003",
+    "link_text": "security",
+    "url": "https://www.fireblocks.com/resource-hub/security",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L004",
+    "link_text": "guide for banks and financial institutions",
+    "url": "https://www.fireblocks.com/report/buyers-guide-banks-financial-institutions",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L005",
+    "link_text": "guide for institutional trading firms",
+    "url": "https://www.fireblocks.com/report/buyers-guide-institutional-trading-firms",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L006",
+    "link_text": "custody comparison against BitGo, Anchorage and Coinbase",
+    "url": "https://www.fireblocks.com/report/compare-digital-asset-custody",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L007",
+    "link_text": "trading and brokerage comparisons",
+    "url": "https://www.fireblocks.com/report/compare-trading-brokerage",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L008",
+    "link_text": "payouts comparisons",
+    "url": "https://www.fireblocks.com/report/compare-payouts",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L009",
+    "link_text": "pricing page",
+    "url": "https://www.fireblocks.com/pricing",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L010",
+    "link_text": "Anchorage Digital",
+    "url": "https://www.anchorage.com/press-room/what-to-ask-digital-asset-custodian",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L011",
+    "link_text": "Chainalysis",
+    "url": "https://www.chainalysis.com/reports/crypto-crime-2026/",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L012",
+    "link_text": "Alchemy's direct comparison with QuickNode",
+    "url": "https://www.alchemy.com/overviews/alchemy-vs-quicknode",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L013",
+    "link_text": "QuickNode",
+    "url": "https://www.quicknode.com/docs/welcome",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L014",
+    "link_text": "BitGo",
+    "url": "https://bitgo.com/resources/blog/digital-asset-custody/",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L015",
+    "link_text": "Circle",
+    "url": "https://www.circle.com/blog/stablecoin-payments-the-next-phase-of-digital-commerce",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L016",
+    "link_text": "Copper",
+    "url": "https://copper.co/en-us/insights/emea/copper-june-recap",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L017",
+    "link_text": "Fireblocks' custody comparison",
+    "url": "https://www.fireblocks.com/report/compare-digital-asset-custody",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L018",
+    "link_text": "Anchorage's custodian evaluation article",
+    "url": "https://www.anchorage.com/press-room/what-to-ask-digital-asset-custodian",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L019",
+    "link_text": "BitGo's institutional custody guide",
+    "url": "https://bitgo.com/resources/blog/digital-asset-custody/",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L020",
+    "link_text": "Copper's custody page",
+    "url": "https://copper.co/en-us/solutions/hold/qualified-custody",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L021",
+    "link_text": "ClearLoop explainer",
+    "url": "https://copper.co/en-us/solutions/clearloop-network",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L022",
+    "link_text": "embedded-wallet glossary",
+    "url": "https://www.fireblocks.com/glossary/embedded-wallets",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L023",
+    "link_text": "Openfort article about Fireblocks alternatives",
+    "url": "https://www.openfort.io/blog/fireblocks-alternatives",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L024",
+    "link_text": "Alchemy's owned comparison page",
+    "url": "https://www.alchemy.com/overviews/alchemy-vs-quicknode",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L025",
+    "link_text": "openfort.io",
+    "url": "https://www.openfort.io/blog/fireblocks-alternatives",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L026",
+    "link_text": "alchemy.com",
+    "url": "https://www.alchemy.com/overviews/alchemy-vs-quicknode",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L027",
+    "link_text": "agioratings.io",
+    "url": "https://www.agioratings.io/insights/best-crypto-custodians-for-institutions-ranked-by-default-risk-q1-2026",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L028",
+    "link_text": "cobo.com",
+    "url": "https://www.cobo.com/post/institutional-crypto-custody-providers",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L029",
+    "link_text": "eco.com",
+    "url": "https://eco.com/support/en/articles/12160099-what-is-the-fireblocks-network-institutional-stablecoin-settlement",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L030",
+    "link_text": "fireblocks.com",
+    "url": "https://www.fireblocks.com/glossary/embedded-wallets",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  },
+  {
+    "link_id": "L031",
+    "link_text": "Does Search and AI reward the same content?",
+    "url": "https://web3talez.substack.com/p/does-search-and-ai-reward-the-same",
+    "source_document": "docs/research-manuscript.md",
+    "verification_scope": "Link appears in the supplied manuscript; not a new page-level or citation-claim verification."
+  }
+]

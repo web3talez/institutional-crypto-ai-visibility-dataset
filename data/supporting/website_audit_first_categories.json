@@ -1,0 +1,47 @@
+[
+  {
+    "category": "products",
+    "count": "31",
+    "share_pct": "24.0"
+  },
+  {
+    "category": "industries",
+    "count": "6",
+    "share_pct": "4.7"
+  },
+  {
+    "category": "use cases",
+    "count": "6",
+    "share_pct": "4.7"
+  },
+  {
+    "category": "guides",
+    "count": "38",
+    "share_pct": "29.5"
+  },
+  {
+    "category": "comparisons",
+    "count": "8",
+    "share_pct": "6.2"
+  },
+  {
+    "category": "customer stories",
+    "count": "10",
+    "share_pct": "7.8"
+  },
+  {
+    "category": "developer docs",
+    "count": "2",
+    "share_pct": "1.6"
+  },
+  {
+    "category": "pricing",
+    "count": "1",
+    "share_pct": "0.8"
+  },
+  {
+    "category": "other",
+    "count": "27",
+    "share_pct": "20.9"
+  }
+]

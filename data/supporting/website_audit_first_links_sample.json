@@ -1,0 +1,74 @@
+[
+  {
+    "Source": "/",
+    "Target": "/products/wallets",
+    "Anchor/context": "Wallets",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/products/treasury-management",
+    "Anchor/context": "Treasury management",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/products/payments",
+    "Anchor/context": "Payments",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/solutions/digital-asset-infrastructure",
+    "Anchor/context": "Digital asset infrastructure",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/solutions/stablecoin-infrastructure",
+    "Anchor/context": "Stablecoin infrastructure",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/industry/trading-firms",
+    "Anchor/context": "Trading firms",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/industry/banks",
+    "Anchor/context": "Financial institutions",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/use-case/corporate-treasury",
+    "Anchor/context": "Corporate Treasury",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/developers",
+    "Anchor/context": "Developers",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/resources",
+    "Anchor/context": "Reports and guides",
+    "Relationship": "global navigation"
+  },
+  {
+    "Source": "/",
+    "Target": "/customers/revolut",
+    "Anchor/context": "Revolut",
+    "Relationship": "homepage feature"
+  },
+  {
+    "Source": "/llms.txt",
+    "Target": "various Fireblocks pages",
+    "Anchor/context": "manifest enumeration",
+    "Relationship": "robots-declared sitemap/manifest"
+  }
+]
