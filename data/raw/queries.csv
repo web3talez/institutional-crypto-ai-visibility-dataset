@@ -1,0 +1,51 @@
+query_id,category,intent_type,query
+Q001,Custody,recommendation,best crypto custody providers for institutions
+Q002,Custody,buyer_intent,crypto custody providers for banks
+Q003,Custody,informational,qualified crypto custodian for digital assets
+Q004,Custody,recommendation,institutional crypto custody platforms
+Q005,Custody,comparison,Fireblocks vs Anchorage
+Q006,Stablecoin infrastructure,recommendation,best stablecoin infrastructure providers
+Q007,Stablecoin infrastructure,informational,how can a fintech issue a stablecoin
+Q008,Stablecoin infrastructure,buyer_intent,stablecoin API providers
+Q009,Stablecoin infrastructure,buyer_intent,infrastructure for launching stablecoin payments
+Q010,Stablecoin infrastructure,alternatives,Circle alternatives for stablecoin infrastructure
+Q011,Tokenization and real-world assets,recommendation,best platforms for tokenizing real world assets
+Q012,Tokenization and real-world assets,recommendation,institutional tokenization infrastructure
+Q013,Tokenization and real-world assets,buyer_intent,infrastructure for tokenized securities
+Q014,Tokenization and real-world assets,informational,how banks tokenize assets
+Q015,Tokenization and real-world assets,alternatives,Ondo alternatives
+Q016,Crypto payments,recommendation,best crypto payment infrastructure providers for fintechs
+Q017,Crypto payments,buyer_intent,crypto payment APIs for banks
+Q018,Crypto payments,informational,how can a fintech accept stablecoin payments
+Q019,Crypto payments,comparison,stablecoin payment infrastructure comparison
+Q020,Crypto payments,pricing,crypto payment infrastructure pricing
+Q021,"Compliance, AML and blockchain intelligence",recommendation,best crypto compliance platforms
+Q022,"Compliance, AML and blockchain intelligence",informational,blockchain transaction monitoring tools
+Q023,"Compliance, AML and blockchain intelligence",buyer_intent,crypto AML providers
+Q024,"Compliance, AML and blockchain intelligence",alternatives,Chainalysis alternatives
+Q025,"Compliance, AML and blockchain intelligence",recommendation,best blockchain analytics platform for financial institutions
+Q026,Institutional trading and settlement,buyer_intent,institutional crypto settlement infrastructure
+Q027,Institutional trading and settlement,recommendation,crypto trading infrastructure for institutions
+Q028,Institutional trading and settlement,informational,reduce counterparty risk in crypto trading
+Q029,Institutional trading and settlement,alternatives,Fireblocks alternatives for institutional trading
+Q030,Institutional trading and settlement,buyer_intent,institutional crypto prime brokerage infrastructure
+Q031,Blockchain infrastructure and APIs,recommendation,best blockchain API providers
+Q032,Blockchain infrastructure and APIs,buyer_intent,blockchain infrastructure for fintechs
+Q033,Blockchain infrastructure and APIs,recommendation,best RPC provider for enterprise
+Q034,Blockchain infrastructure and APIs,comparison,Alchemy vs QuickNode
+Q035,Blockchain infrastructure and APIs,buyer_intent,blockchain node infrastructure for institutions
+Q036,Wallet infrastructure,recommendation,best wallet infrastructure providers for fintechs
+Q037,Wallet infrastructure,buyer_intent,embedded crypto wallet API for banks
+Q038,Wallet infrastructure,informational,how to build secure institutional crypto wallets
+Q039,Wallet infrastructure,comparison,MPC wallet infrastructure providers comparison
+Q040,Wallet infrastructure,pricing,wallet as a service pricing for fintechs
+Q041,Security,recommendation,best digital asset security platforms for institutions
+Q042,Security,buyer_intent,MPC security infrastructure for financial institutions
+Q043,Security,informational,how banks secure digital asset transfers
+Q044,Security,comparison,institutional crypto security platform comparison
+Q045,Security,alternatives,Fireblocks alternatives for digital asset security
+Q046,Commercial comparison and buyer intent,pricing,institutional crypto custody pricing
+Q047,Commercial comparison and buyer intent,pricing,cheapest institutional crypto custody provider
+Q048,Commercial comparison and buyer intent,buyer_intent,crypto infrastructure providers for fintechs
+Q049,Commercial comparison and buyer intent,recommendation,best crypto infrastructure company for banks
+Q050,Commercial comparison and buyer intent,buyer_intent,stablecoin infrastructure provider with strong compliance support

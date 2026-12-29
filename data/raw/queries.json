@@ -1,0 +1,302 @@
+[
+  {
+    "query_id": "Q001",
+    "category": "Custody",
+    "intent_type": "recommendation",
+    "query": "best crypto custody providers for institutions"
+  },
+  {
+    "query_id": "Q002",
+    "category": "Custody",
+    "intent_type": "buyer_intent",
+    "query": "crypto custody providers for banks"
+  },
+  {
+    "query_id": "Q003",
+    "category": "Custody",
+    "intent_type": "informational",
+    "query": "qualified crypto custodian for digital assets"
+  },
+  {
+    "query_id": "Q004",
+    "category": "Custody",
+    "intent_type": "recommendation",
+    "query": "institutional crypto custody platforms"
+  },
+  {
+    "query_id": "Q005",
+    "category": "Custody",
+    "intent_type": "comparison",
+    "query": "Fireblocks vs Anchorage"
+  },
+  {
+    "query_id": "Q006",
+    "category": "Stablecoin infrastructure",
+    "intent_type": "recommendation",
+    "query": "best stablecoin infrastructure providers"
+  },
+  {
+    "query_id": "Q007",
+    "category": "Stablecoin infrastructure",
+    "intent_type": "informational",
+    "query": "how can a fintech issue a stablecoin"
+  },
+  {
+    "query_id": "Q008",
+    "category": "Stablecoin infrastructure",
+    "intent_type": "buyer_intent",
+    "query": "stablecoin API providers"
+  },
+  {
+    "query_id": "Q009",
+    "category": "Stablecoin infrastructure",
+    "intent_type": "buyer_intent",
+    "query": "infrastructure for launching stablecoin payments"
+  },
+  {
+    "query_id": "Q010",
+    "category": "Stablecoin infrastructure",
+    "intent_type": "alternatives",
+    "query": "Circle alternatives for stablecoin infrastructure"
+  },
+  {
+    "query_id": "Q011",
+    "category": "Tokenization and real-world assets",
+    "intent_type": "recommendation",
+    "query": "best platforms for tokenizing real world assets"
+  },
+  {
+    "query_id": "Q012",
+    "category": "Tokenization and real-world assets",
+    "intent_type": "recommendation",
+    "query": "institutional tokenization infrastructure"
+  },
+  {
+    "query_id": "Q013",
+    "category": "Tokenization and real-world assets",
+    "intent_type": "buyer_intent",
+    "query": "infrastructure for tokenized securities"
+  },
+  {
+    "query_id": "Q014",
+    "category": "Tokenization and real-world assets",
+    "intent_type": "informational",
+    "query": "how banks tokenize assets"
+  },
+  {
+    "query_id": "Q015",
+    "category": "Tokenization and real-world assets",
+    "intent_type": "alternatives",
+    "query": "Ondo alternatives"
+  },
+  {
+    "query_id": "Q016",
+    "category": "Crypto payments",
+    "intent_type": "recommendation",
+    "query": "best crypto payment infrastructure providers for fintechs"
+  },
+  {
+    "query_id": "Q017",
+    "category": "Crypto payments",
+    "intent_type": "buyer_intent",
+    "query": "crypto payment APIs for banks"
+  },
+  {
+    "query_id": "Q018",
+    "category": "Crypto payments",
+    "intent_type": "informational",
+    "query": "how can a fintech accept stablecoin payments"
+  },
+  {
+    "query_id": "Q019",
+    "category": "Crypto payments",
+    "intent_type": "comparison",
+    "query": "stablecoin payment infrastructure comparison"
+  },
+  {
+    "query_id": "Q020",
+    "category": "Crypto payments",
+    "intent_type": "pricing",
+    "query": "crypto payment infrastructure pricing"
+  },
+  {
+    "query_id": "Q021",
+    "category": "Compliance, AML and blockchain intelligence",
+    "intent_type": "recommendation",
+    "query": "best crypto compliance platforms"
+  },
+  {
+    "query_id": "Q022",
+    "category": "Compliance, AML and blockchain intelligence",
+    "intent_type": "informational",
+    "query": "blockchain transaction monitoring tools"
+  },
+  {
+    "query_id": "Q023",
+    "category": "Compliance, AML and blockchain intelligence",
+    "intent_type": "buyer_intent",
+    "query": "crypto AML providers"
+  },
+  {
+    "query_id": "Q024",
+    "category": "Compliance, AML and blockchain intelligence",
+    "intent_type": "alternatives",
+    "query": "Chainalysis alternatives"
+  },
+  {
+    "query_id": "Q025",
+    "category": "Compliance, AML and blockchain intelligence",
+    "intent_type": "recommendation",
+    "query": "best blockchain analytics platform for financial institutions"
+  },
+  {
+    "query_id": "Q026",
+    "category": "Institutional trading and settlement",
+    "intent_type": "buyer_intent",
+    "query": "institutional crypto settlement infrastructure"
+  },
+  {
+    "query_id": "Q027",
+    "category": "Institutional trading and settlement",
+    "intent_type": "recommendation",
+    "query": "crypto trading infrastructure for institutions"
+  },
+  {
+    "query_id": "Q028",
+    "category": "Institutional trading and settlement",
+    "intent_type": "informational",
+    "query": "reduce counterparty risk in crypto trading"
+  },
+  {
+    "query_id": "Q029",
+    "category": "Institutional trading and settlement",
+    "intent_type": "alternatives",
+    "query": "Fireblocks alternatives for institutional trading"
+  },
+  {
+    "query_id": "Q030",
+    "category": "Institutional trading and settlement",
+    "intent_type": "buyer_intent",
+    "query": "institutional crypto prime brokerage infrastructure"
+  },
+  {
+    "query_id": "Q031",
+    "category": "Blockchain infrastructure and APIs",
+    "intent_type": "recommendation",
+    "query": "best blockchain API providers"
+  },
+  {
+    "query_id": "Q032",
+    "category": "Blockchain infrastructure and APIs",
+    "intent_type": "buyer_intent",
+    "query": "blockchain infrastructure for fintechs"
+  },
+  {
+    "query_id": "Q033",
+    "category": "Blockchain infrastructure and APIs",
+    "intent_type": "recommendation",
+    "query": "best RPC provider for enterprise"
+  },
+  {
+    "query_id": "Q034",
+    "category": "Blockchain infrastructure and APIs",
+    "intent_type": "comparison",
+    "query": "Alchemy vs QuickNode"
+  },
+  {
+    "query_id": "Q035",
+    "category": "Blockchain infrastructure and APIs",
+    "intent_type": "buyer_intent",
+    "query": "blockchain node infrastructure for institutions"
+  },
+  {
+    "query_id": "Q036",
+    "category": "Wallet infrastructure",
+    "intent_type": "recommendation",
+    "query": "best wallet infrastructure providers for fintechs"
+  },
+  {
+    "query_id": "Q037",
+    "category": "Wallet infrastructure",
+    "intent_type": "buyer_intent",
+    "query": "embedded crypto wallet API for banks"
+  },
+  {
+    "query_id": "Q038",
+    "category": "Wallet infrastructure",
+    "intent_type": "informational",
+    "query": "how to build secure institutional crypto wallets"
+  },
+  {
+    "query_id": "Q039",
+    "category": "Wallet infrastructure",
+    "intent_type": "comparison",
+    "query": "MPC wallet infrastructure providers comparison"
+  },
+  {
+    "query_id": "Q040",
+    "category": "Wallet infrastructure",
+    "intent_type": "pricing",
+    "query": "wallet as a service pricing for fintechs"
+  },
+  {
+    "query_id": "Q041",
+    "category": "Security",
+    "intent_type": "recommendation",
+    "query": "best digital asset security platforms for institutions"
+  },
+  {
+    "query_id": "Q042",
+    "category": "Security",
+    "intent_type": "buyer_intent",
+    "query": "MPC security infrastructure for financial institutions"
+  },
+  {
+    "query_id": "Q043",
+    "category": "Security",
+    "intent_type": "informational",
+    "query": "how banks secure digital asset transfers"
+  },
+  {
+    "query_id": "Q044",
+    "category": "Security",
+    "intent_type": "comparison",
+    "query": "institutional crypto security platform comparison"
+  },
+  {
+    "query_id": "Q045",
+    "category": "Security",
+    "intent_type": "alternatives",
+    "query": "Fireblocks alternatives for digital asset security"
+  },
+  {
+    "query_id": "Q046",
+    "category": "Commercial comparison and buyer intent",
+    "intent_type": "pricing",
+    "query": "institutional crypto custody pricing"
+  },
+  {
+    "query_id": "Q047",
+    "category": "Commercial comparison and buyer intent",
+    "intent_type": "pricing",
+    "query": "cheapest institutional crypto custody provider"
+  },
+  {
+    "query_id": "Q048",
+    "category": "Commercial comparison and buyer intent",
+    "intent_type": "buyer_intent",
+    "query": "crypto infrastructure providers for fintechs"
+  },
+  {
+    "query_id": "Q049",
+    "category": "Commercial comparison and buyer intent",
+    "intent_type": "recommendation",
+    "query": "best crypto infrastructure company for banks"
+  },
+  {
+    "query_id": "Q050",
+    "category": "Commercial comparison and buyer intent",
+    "intent_type": "buyer_intent",
+    "query": "stablecoin infrastructure provider with strong compliance support"
+  }
+]
